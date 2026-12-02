@@ -1,10 +1,9 @@
 import { writeFile } from "node:fs/promises";
 import { chinese, western } from "./recipe_data.mjs";
-import { isAuthorizedHeroOnly } from "./workflow/source-policy.mjs";
-import { stepDuration, stepHeat, recipeTotalMinutes, sourceStepDurations } from "./recipe-step-metadata.mjs";
+import { isAuthorizedHeroOnly } from "./source-policy.mjs";
+import { stepDuration, stepHeat, recipeTotalMinutes, sourceStepDurations, splitRecipeSteps } from "./recipe-step-metadata.mjs";
 import { cleanIngredientName } from "./recipe-ingredient-metadata.mjs";
 import { applyComponentDietaryMetadata } from "./recipe-component-metadata.mjs";
-import { splitRecipeSteps } from "./workflow/recipe-state.mjs";
 import { recipeId } from "./recipe-ids.mjs";
 import { displayIngredients } from "./display-ingredients.mjs";
 
