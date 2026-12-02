@@ -1,6 +1,8 @@
 import { cp, mkdir, readFile, rm, stat, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { readProjectRecipeRelease } from "../src/rag/published-recipes.mjs";
+import { publishRecipeRelease } from "./publish-recipe-release.mjs";
 
 const projectRoot = resolve(fileURLToPath(new URL("..", import.meta.url)));
 const outputRoot = resolve(projectRoot, "dist");
@@ -8,6 +10,10 @@ const outputRoot = resolve(projectRoot, "dist");
 if (dirname(outputRoot) !== projectRoot) {
   throw new Error(`拒绝清理项目目录之外的构建路径：${outputRoot}`);
 }
+
+await import("./build_html_demo_data.mjs");
+const release = await readProjectRecipeRelease(resolve(projectRoot, "data/recipes.js"));
+const isProduction = process.env.VERCEL_ENV === "production";
 
 const copies = [
   ["index.html", "index.html"],
@@ -26,6 +32,9 @@ for (const [source, destination] of copies) {
     force: true
   });
 }
+
+const index = await readFile(resolve(outputRoot, "index.html"), "utf8");
+await writeFile(resolve(outputRoot, "index.html"), index.replace('src="data/recipes.js"', `src="data/recipes.js?v=${release.id}"`));
 
 const requiredFiles = [
   "index.html",
@@ -80,6 +89,8 @@ async function writeFunction(functionDir, handlerSource) {
 
 await writeFunction("api/healthz.func", resolve(projectRoot, "api/healthz.mjs"));
 await writeFunction("api/ai/[operation].func", resolve(projectRoot, "api", "ai", "[operation].mjs"));
+await writeFile(resolve(functionsRoot, "api/ai/[operation].func/rag/published-recipe-release.json"),
+  JSON.stringify({ id: release.id }));
 
 const outputConfig = {
   version: 3,
@@ -99,6 +110,8 @@ const outputConfig = {
   ]
 };
 await writeFile(resolve(vercelOutputRoot, "config.json"), `${JSON.stringify(outputConfig, null, 2)}\n`);
+
+if (isProduction) await publishRecipeRelease(release);
 
 console.log(`Vercel 静态构建完成：${outputRoot}`);
 console.log(`Vercel Build Output 已生成：${vercelOutputRoot}`);

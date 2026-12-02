@@ -2,6 +2,7 @@ import { chromium } from "playwright-core";
 import { pathToFileURL } from "node:url";
 import { resolve } from "node:path";
 import { chinese, western } from "../tools/recipe_data.mjs";
+import { recipeId } from "../tools/recipe-ids.mjs";
 
 const baseUrl = process.env.DEMO_URL || pathToFileURL(resolve(process.env.DEMO_ENTRY || "index.html")).href;
 const expectDeepSeek = process.env.EXPECT_DEEPSEEK === "1";
@@ -14,8 +15,8 @@ const browser = await chromium.launch({
 const page = await browser.newPage({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1 });
 const errors = [];
 const sourceTotals = new Map([
-  ...chinese.map((recipe, index) => [`cn-${String(index + 1).padStart(3, "0")}`, recipe.timing?.totalMinutes]),
-  ...western.map((recipe, index) => [`west-${String(index + 1).padStart(3, "0")}`, recipe.timing?.totalMinutes])
+  ...chinese.map((recipe) => [recipeId("chinese", recipe.name), recipe.timing?.totalMinutes]),
+  ...western.map((recipe) => [recipeId("western", recipe.name), recipe.timing?.totalMinutes])
 ]);
 page.on("console", (message) => {
   if (message.type() === "error") errors.push(`console: ${message.text()}`);
@@ -40,7 +41,7 @@ try {
   const primaryBackground = await page.locator(".choice-card.primary").evaluate((element) => getComputedStyle(element, "::before").backgroundImage);
   assert(primaryBackground.includes("home-ingredient-basket-v1.png"), "第一张主入口卡没有食材篮背景图");
   const secondaryBackground = await page.locator(".choice-card.secondary").evaluate((element) => getComputedStyle(element, "::before").backgroundImage);
-  assert(secondaryBackground.includes("32-beijing-kaoya.png"), "第二张主入口卡没有高清菜品背景图");
+  assert(secondaryBackground.includes("02-gongbao-jiding.png"), "第二张主入口卡没有使用在架菜品图片");
   await page.setViewportSize({ width: 938, height: 945 });
   const primaryBox = await page.locator(".choice-card.primary").boundingBox();
   const secondaryBox = await page.locator(".choice-card.secondary").boundingBox();
@@ -368,7 +369,7 @@ try {
         assert(recipe.time === 225 && recipe.defaultServings === 16, "肉酱225分钟/16份被覆盖");
         assert(recipe.source === "https://www.seriouseats.com/basic-ragu-bolognese-recipe", "肉酱信源串用");
         assert(recipe.steps.every((step) => !step.image), "用户允许的肉酱成品图例外被错误补图");
-        assert(recipe.ingredients[11].name === "现磨肉豆蔻粉", "肉豆蔻一撮被保留在食材身份中");
+        assert(recipe.ingredients[11].name === "肉豆蔻粉", "肉豆蔻一撮被保留在食材身份中");
         assert(recipe.steps[2].heat === null, "按需调低火力被作固定小火");
       }
       if (recipe.id === "cn-004") {

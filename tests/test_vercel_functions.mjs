@@ -266,8 +266,8 @@ try {
   const thumbnails = await readdir(resolve("dist/assets/dishes/thumbnails"));
   const originalImageCount = originals.filter((file) => /\.(png|jpg|jpeg)$/i.test(file)).length;
   const thumbnailImageCount = thumbnails.filter((file) => /\.(png|jpg|jpeg)$/i.test(file)).length;
-  assert(originalImageCount === 90, "Vercel 构建没有包含 90 张菜品原图");
-  assert(thumbnailImageCount === 90, "Vercel 构建没有包含 90 张菜品缩略图");
+  assert(originalImageCount === 79, "Vercel 构建的菜品原图数量错误");
+  assert(thumbnailImageCount === 79, "Vercel 构建的菜品缩略图数量错误");
 
   const outputConfig = JSON.parse(await readFile(".vercel/output/config.json", "utf8"));
   assert(outputConfig.version === 3, "Build Output 配置版本不正确");

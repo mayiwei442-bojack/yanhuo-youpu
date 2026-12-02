@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { chinese, western } from "../recipe_data.mjs";
+import { recipeId } from "../recipe-ids.mjs";
 
 const rootUrl = new URL("../../", import.meta.url);
 const allowedProgressStatuses = new Set(["pending", "in_progress", "done", "failed"]);
@@ -8,10 +9,6 @@ const expectedRunSteps = ["research", "ingestion", "edit", "validator", "review"
 
 async function readJson(relativePath) {
   return JSON.parse(await readFile(new URL(relativePath, rootUrl), "utf8"));
-}
-
-function expectedId(category, index) {
-  return `${category === "chinese" ? "cn" : "west"}-${String(index + 1).padStart(3, "0")}`;
 }
 
 function validateProgressCategory(category, recipes, entries, seenIds, seenNames) {
@@ -25,7 +22,7 @@ function validateProgressCategory(category, recipes, entries, seenIds, seenNames
       ["id", "name", "status", "lastRunId", "completedAt"],
       `${category}[${index}] 字段不符合 Spec`
     );
-    assert.equal(entry.id, expectedId(category, index), `${category}[${index}] ID 不稳定`);
+    assert.equal(entry.id, recipeId(category, recipe.name), `${category}[${index}] ID 不稳定`);
     assert.equal(entry.name, recipe.name, `${entry.id} 名称与 tools/recipe_data.mjs 不一致`);
     assert(allowedProgressStatuses.has(entry.status), `${entry.id} 状态非法`);
     assert(entry.lastRunId === null || typeof entry.lastRunId === "string", `${entry.id} lastRunId 非法`);

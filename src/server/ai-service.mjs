@@ -37,7 +37,7 @@ function parseJsonValue(value) {
   }
 }
 
-export function createAiService(environment = process.env, { fetchImpl = globalThis.fetch } = {}) {
+export function createAiService(environment = process.env, { fetchImpl = globalThis.fetch, localRelease } = {}) {
   const deepseekApiKey = environment.DEEPSEEK_API_KEY || "";
   const deepseekModel = environment.DEEPSEEK_MODEL || DEFAULT_MODEL;
   const deepseekBaseUrl = String(environment.DEEPSEEK_BASE_URL || DEFAULT_BASE_URL).replace(/\/+$/, "");
@@ -418,7 +418,7 @@ export function createAiService(environment = process.env, { fetchImpl = globalT
 
     let result;
     if (operation === "chat") {
-      result = { data: await answerRecipeQuestion(body, { environment, callModel: callDeepSeek, fetchImpl }) };
+      result = { data: await answerRecipeQuestion(body, { environment, callModel: callDeepSeek, fetchImpl, localRelease }) };
     } else if (operation === "recognize-ingredient-photo") {
       const imageDataUrl = String(body.imageDataUrl || "");
       if (!/^data:image\/(png|jpe?g|webp);base64,/.test(imageDataUrl)) {

@@ -4,13 +4,15 @@ import { extname, join, normalize, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 import { createAiService } from "./src/server/ai-service.mjs";
 import { loadRagEnv } from "./src/rag/supabase-client.mjs";
+import { readProjectRecipeRelease } from "./src/rag/published-recipes.mjs";
 
 const root = fileURLToPath(new URL(".", import.meta.url));
 
 await loadRagEnv({ cwd: root });
 
 const port = Number(process.env.PORT || 8787);
-const aiService = createAiService(process.env);
+const localRelease = await readProjectRecipeRelease(new URL("./data/recipes.js", import.meta.url));
+const aiService = createAiService(process.env, { localRelease });
 
 const mimeTypes = {
   ".html": "text/html; charset=utf-8",

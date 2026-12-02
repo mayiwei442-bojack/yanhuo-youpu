@@ -50,7 +50,7 @@ export async function hybridSearch({
     limit: limit * 2,
     maxPerSource: limit * 2
   });
-  const filters = { content: `ilike.*${query.trim()}*` };
+  const filters = { content: `ilike.*${query.trim()}*`, "metadata->>projectReleaseId": null };
   if (recipeEntityId) filters.recipe_entity_id = recipeEntityId;
   if (chunkTypes?.length) filters.chunk_type = chunkTypes;
   const keyword = await client.select("kb_chunks", {

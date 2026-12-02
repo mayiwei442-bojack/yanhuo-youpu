@@ -1,4 +1,5 @@
 import { chinese, western } from "../recipe_data.mjs";
+import { recipeId } from "../recipe-ids.mjs";
 
 const GROUPS = [
   ["chinese", "cn", chinese],
@@ -7,7 +8,7 @@ const GROUPS = [
 
 export function createRecipeCatalog(groups = GROUPS) {
   return groups.flatMap(([category, prefix, recipes]) => recipes.map((recipe, index) => ({
-    id: `${prefix}-${String(index + 1).padStart(3, "0")}`,
+    id: recipeId(category, recipe.name),
     category,
     index,
     record: structuredClone(recipe)
