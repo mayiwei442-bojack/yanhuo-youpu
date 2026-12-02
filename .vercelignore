@@ -9,9 +9,6 @@ docs/
 tests/
 workflow/
 .codex/
-tools/workflow/*
-!tools/workflow/source-policy.mjs
-!tools/workflow/recipe-state.mjs
 CODEX_RAG_SPEC.md
 AGENTS.md
 outputs/
