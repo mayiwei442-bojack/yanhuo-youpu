@@ -1,13 +1,9 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { chinese, western } from "../recipe_data.mjs";
+import { recipeId } from "../recipe-ids.mjs";
 
 const outputUrl = new URL("../../workflow/recipe-progress.json", import.meta.url);
 const allowedStatuses = new Set(["pending", "in_progress", "done", "failed"]);
-
-function recipeId(category, index) {
-  const prefix = category === "chinese" ? "cn" : "west";
-  return `${prefix}-${String(index + 1).padStart(3, "0")}`;
-}
 
 async function readExistingProgress() {
   try {
@@ -24,7 +20,7 @@ function buildCategory(category, recipes, existingEntries) {
   );
 
   return recipes.map((recipe, index) => {
-    const id = recipeId(category, index);
+    const id = recipeId(category, recipe.name);
     const existing = existingById.get(id);
     const canPreserve = existing?.name === recipe.name && allowedStatuses.has(existing?.status);
     return {

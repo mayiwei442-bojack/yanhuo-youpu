@@ -1,17 +1,16 @@
 import { writeFile } from "node:fs/promises";
 import { chinese, western } from "./recipe_data.mjs";
-import { isAuthorizedHeroOnly } from "./workflow/source-policy.mjs";
-import { stepDuration, stepHeat, recipeTotalMinutes, sourceStepDurations } from "./recipe-step-metadata.mjs";
+import { isAuthorizedHeroOnly } from "./source-policy.mjs";
+import { stepDuration, stepHeat, recipeTotalMinutes, sourceStepDurations, splitRecipeSteps } from "./recipe-step-metadata.mjs";
 import { cleanIngredientName } from "./recipe-ingredient-metadata.mjs";
 import { applyComponentDietaryMetadata } from "./recipe-component-metadata.mjs";
-import { splitRecipeSteps } from "./workflow/recipe-state.mjs";
+import { recipeId } from "./recipe-ids.mjs";
+import { displayIngredients } from "./display-ingredients.mjs";
 
 const HERITAGE_FLAVORS = new Set([
   "桂林米粉",
-  "羊肉泡馍",
   "胡辣汤",
-  "柳州螺蛳粉",
-  "兰州清汤牛肉面"
+  "柳州螺蛳粉"
 ]);
 
 const BASIC_INGREDIENT = /盐|糖|油|水|淀粉|胡椒|料酒|醋|生抽|老抽|酱油|香料|八角|香叶|花椒|葱|姜|蒜|高汤|鸡汤|鱼汤|牛高汤|百里香|迷迭香|孜然|泡打粉|小苏打/;
@@ -20,7 +19,7 @@ function parseIngredients(text) {
   return text
     .split(/[；;]/u)
     .map((raw, index) => {
-      const label = raw.trim();
+      const label = displayIngredients(raw.trim());
       const name = cleanIngredientName(label) || label;
       return {
         id: `ingredient-${String(index + 1).padStart(2, "0")}`,
@@ -35,7 +34,7 @@ function parseIngredients(text) {
 function splitSteps(text) {
   const parts = splitRecipeSteps(text);
   return parts.map((part, index) => {
-    const instruction = part.replace(/^\d+[）)]\s*/u, "").trim();
+    const instruction = displayIngredients(part.replace(/^\d+[）)]\s*/u, "").trim());
     const duration = stepDuration(instruction);
     const heat = stepHeat(instruction);
     return {
@@ -71,7 +70,7 @@ function detectAllergens(text) {
   return rules.filter(([, pattern]) => pattern.test(text)).map(([id]) => id);
 }
 
-function buildRecipe(recipe, index, type) {
+function buildRecipe(recipe, type) {
   const ingredients = parseIngredients(recipe.ingredients);
   const steps = splitSteps(recipe.steps);
   const durations = sourceStepDurations(recipe.timing, steps.map((step) => step.instruction));
@@ -92,7 +91,7 @@ function buildRecipe(recipe, index, type) {
     if (!media.hero?.path || /^https?:/u.test(media.hero.path)) {
       throw new Error(`${recipe.name} 缺少仓库本地成品图`);
     }
-    const heroOnly = isAuthorizedHeroOnly({ recipeId: `${type === "chinese" ? "cn" : "west"}-${String(index + 1).padStart(3, "0")}`, sourceUrl: recipe.source, authorization: media.heroOnlyAuthorization });
+    const heroOnly = isAuthorizedHeroOnly({ recipeId: recipeId(type, recipe.name), sourceUrl: recipe.source, authorization: media.heroOnlyAuthorization });
     if (!Array.isArray(media.steps) || (media.steps.length < 1 && !heroOnly)) {
       throw new Error(`${recipe.name} 至少需要一张仓库本地步骤图`);
     }
@@ -125,7 +124,7 @@ function buildRecipe(recipe, index, type) {
       ? "简单"
       : "适中");
   const isHeritageFlavor = HERITAGE_FLAVORS.has(recipe.name);
-  const id = `${type === "chinese" ? "cn" : "west"}-${String(index + 1).padStart(3, "0")}`;
+  const id = recipeId(type, recipe.name);
   const vegetarianCheckText = recipe.ingredients.replace(/鸡蛋|蛋黄|蛋液|蛋白/gu, "");
 
   return {
@@ -179,9 +178,10 @@ function buildRecipe(recipe, index, type) {
 }
 
 const recipes = [
-  ...chinese.map((recipe, index) => buildRecipe(recipe, index, "chinese")),
-  ...western.map((recipe, index) => buildRecipe(recipe, index, "western"))
+  ...chinese.map((recipe) => buildRecipe(recipe, "chinese")),
+  ...western.map((recipe) => buildRecipe(recipe, "western"))
 ];
+if (new Set(recipes.map((recipe) => recipe.id)).size !== recipes.length) throw new Error("菜谱编号重复");
 
 for (const recipe of recipes) {
   for (const link of recipe.recipeLinks || []) {

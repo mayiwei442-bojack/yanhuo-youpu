@@ -90,6 +90,8 @@ api/ai/[operation].mjs
 
 `tools/build_vercel_output.mjs` 只把 `index.html`、`assets/`、`data/`、`src/js/` 和 `src/styles/` 放入 `dist/`。`.env`、`server.mjs`、`package.json` 和服务端源码不会成为公开静态文件。
 
+修改正式菜谱时编辑 `tools/recipe_data.mjs`。正式构建重新生成网页文件，并把同一版的配方和检索向量同时更新到 `kb_documents.normalized_json` 和 `kb_chunks`。助手按网页的发布版本号限定查询范围。原有研究资料继续用于后台工作流。构建环境需要现有 Supabase、Voyage AI 配置及 Vercel 系统变量。写入或回读校验失败时构建会退出。本地和预览助手需要数据库已有对应版本。回退旧网页前应重新同步对应的菜谱和向量。
+
 ### Vercel 控制台设置
 
 1. 使用 GitHub 登录 Vercel，并导入私有仓库 `mayiwei442-bojack/yanhuo-youpu`。

@@ -450,7 +450,7 @@ img {
   content: "";
   background:
     linear-gradient(90deg, var(--smoke) 0%, rgba(23, 63, 54, 0.95) 38%, rgba(23, 63, 54, 0.5) 64%, rgba(23, 63, 54, 0.08) 100%),
-    url("../../assets/dishes/ai/32-beijing-kaoya.png") 106% 58% / 74% auto no-repeat;
+    url("../../assets/dishes/ai/02-gongbao-jiding.png") 106% 58% / 74% auto no-repeat;
   opacity: 0.98;
 }
 

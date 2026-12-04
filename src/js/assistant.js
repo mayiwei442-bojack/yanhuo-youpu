@@ -54,11 +54,13 @@
       const links = document.createElement("div");
       links.className = "assistant-source-links";
       const names = [source.recipeName, ...(Array.isArray(source.aliases) ? source.aliases : [])];
-      const recipe = (global.YANHUO_RECIPES || []).find((item) => names.some((value) => value === item.name || value === item.en));
+      const recipes = global.YANHUO_RECIPES || [];
+      const recipe = source.recipeId ? recipes.find((item) => item.id === source.recipeId)
+        : recipes.find((item) => names.some((value) => value === item.name || value === item.en));
       if (recipe) {
         const local = document.createElement("a");
         local.href = `#/recipe/${encodeURIComponent(recipe.id)}`;
-        local.textContent = recipe.source && recipe.source.replace(/\/$/, "") === String(source.url || "").replace(/\/$/, "")
+        local.textContent = source.recipeId || (recipe.source && recipe.source.replace(/\/$/, "") === String(source.url || "").replace(/\/$/, ""))
           ? "查看菜谱 →" : "站内同名菜谱 →";
         local.addEventListener("click", () => setOpen(false));
         links.append(local);

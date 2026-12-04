@@ -3,6 +3,13 @@ import { createRecipeCatalog, createRecipeSnapshot, splitRecipeSteps } from "../
 import { validateRecipeChange, validateRecipeAddition } from "../../tools/workflow/validate-recipe.mjs";
 
 const original = createRecipeCatalog();
+const withoutRecipe = createRecipeCatalog([
+  ["chinese", "cn", original.filter((item) => item.category === "chinese" && item.id !== "cn-012").map((item) => item.record)],
+  ["western", "west", original.filter((item) => item.category === "western").map((item) => item.record)]
+]);
+for (const item of withoutRecipe) {
+  assert.equal(item.id, original.find((before) => before.record.name === item.record.name).id);
+}
 const elevenSteps = Array.from({ length: 11 }, (_, index) => `${index + 1}）操作${index + 1}。`).join("");
 assert.equal(splitRecipeSteps(elevenSteps).length, 11);
 assert.equal(splitRecipeSteps(elevenSteps)[9], "10）操作10。");

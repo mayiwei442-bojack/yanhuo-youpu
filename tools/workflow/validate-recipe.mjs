@@ -91,7 +91,7 @@ export function validateRecipeAddition({ beforeSnapshot, currentCatalog, targetI
   const target = matches[0];
   if (target) {
     const oldGroup = before.filter((item) => item.category === target.category);
-    if (target.index !== oldGroup.length || targetId !== `${target.category === "chinese" ? "cn" : "west"}-${String(oldGroup.length + 1).padStart(3, "0")}`) errors.push("新菜品必须追加到分类末尾且保留既有ID");
+    if (target.index !== oldGroup.length) errors.push("新菜品必须追加到分类末尾且保留既有ID");
     for (const field of REQUIRED_FIELDS) if (typeof target.record[field] !== "string" || !target.record[field].trim()) errors.push(`新增菜谱缺少字段 ${field}`);
     if (splitRecipeIngredients(target.record.ingredients).length === 0 || splitRecipeSteps(target.record.steps).length < 2) errors.push("新增菜谱原料或步骤不足");
   }

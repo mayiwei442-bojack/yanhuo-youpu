@@ -1,7 +1,7 @@
 # 烟火有谱｜菜品照片库
 
 更新日期：2026-09-10
-当前状态：共 90 张菜品图片，其中 89 张为方形 AI PNG，1 张为从 HowToCook 迁入的实拍 JPEG；用于菜谱卡片、搜索结果、菜谱详情、智能推荐和开始烹饪界面。
+当前状态：共 79 张菜品图片，其中 78 张为方形 AI PNG，1 张为从 HowToCook 迁入的实拍 JPEG；用于菜谱卡片、搜索结果、菜谱详情、智能推荐和开始烹饪界面。
 
 ## AI 图片统一视觉规格
 
@@ -25,26 +25,18 @@
 ### 非遗美食（5）
 
 11. `11-guilin-mifen.png` — 桂林米粉
-12. `12-yangrou-paomo.png` — 羊肉泡馍
 13. `13-hulatang.png` — 胡辣汤
 14. `14-liuzhou-luosifen.png` — 柳州螺蛳粉
-15. `15-lanzhou-qingtang-niuroumian.png` — 兰州清汤牛肉面
 
 ### 追加中餐（30）
 
 26. `26-huiguo-rou.jpeg` — 回锅肉（HowToCook 实拍）
 27. `27-shuizhu-niurou.png` — 水煮牛肉
-28. `28-suancai-yu.png` — 酸菜鱼
 29. `29-dongpo-rou.png` — 东坡肉
 30. `30-baiqie-ji.png` — 白切鸡
 31. `31-koushui-ji.png` — 口水鸡
-32. `32-beijing-kaoya.png` — 北京烤鸭
-33. `33-xiaoji-dun-mogu.png` — 小鸡炖蘑菇
 34. `34-guobaorou.png` — 锅包肉
-35. `35-xihu-cuyu.png` — 西湖醋鱼
-36. `36-longjing-xiaren.png` — 龙井虾仁
 37. `37-suanrong-fensi-zheng-shanbei.png` — 蒜蓉粉丝蒸扇贝
-38. `38-qingchao-xiaren.png` — 清炒虾仁
 39. `39-ganbian-sijidou.png` — 干煸四季豆
 40. `40-mayi-shangshu.png` — 蚂蚁上树
 41. `41-jiachang-doufu.png` — 家常豆腐
@@ -53,13 +45,11 @@
 44. `44-jiucai-chaodan.png` — 韭菜炒鸡蛋
 45. `45-donggua-paigu-tang.png` — 冬瓜排骨汤
 46. `46-lianou-paigu-tang.png` — 莲藕排骨汤
-47. `47-fotiaoqiang.png` — 佛跳墙
 48. `48-lawei-baozai-fan.png` — 腊味煲仔饭
 49. `49-hainan-jifan.png` — 海南鸡饭
 50. `50-dandan-mian.png` — 担担面
 51. `51-zhajiang-mian.png` — 炸酱面
 52. `52-regan-mian.png` — 热干面
-53. `53-chongqing-xiaomian.png` — 重庆小面
 54. `54-xiaolongbao.png` — 小笼包
 55. `55-jiucai-zhurou-jiaozi.png` — 韭菜猪肉饺子
 
@@ -69,7 +59,6 @@
 77. `77-congyou-ban-mian.png` — 葱油拌面
 78. `78-chao-hefen.png` — 炒河粉
 79. `79-roujiamo.png` — 肉夹馍
-80. `80-jianbing-guozi.png` — 煎饼果子
 81. `81-chashao.png` — 叉烧
 82. `82-meicai-kourou.png` — 梅菜扣肉
 83. `83-yanju-ji.png` — 盐焗鸡
@@ -121,6 +110,6 @@
 
 ## 与数据库的差异
 
-菜谱数据库共有 90 道菜，现已全部匹配本目录中的对应照片：60 道中餐和 30 道西餐，当前无待补图。
+本目录保存 79 道在架菜谱的原始成品图。
 
 其中 89 张照片由 AI 生成，可用于当前产品原型和开发；`26-huiguo-rou.jpeg` 是 HowToCook 的回锅肉成品实拍，完整的两张上游图片、来源与许可记录见 `assets/dishes/SOURCES.md`。菜名识别与整体构图已经过基础检查；在正式公开发布前，仍建议人工复核地域菜式、器皿、典型配料及非遗表述的准确性。
