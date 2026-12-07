@@ -28,7 +28,7 @@ function parseIngredients(text) {
         isCore: false
       };
     })
-    .filter((item) => item.label);
+    .filter((item) => item.label && !/^(?:水|清水|自来水|饮用水|纯净水|开水|沸水|冰水|冷水|凉水|温水|煮饭用清水|焯虾用沸水|蒸锅用水|清洗用水)$/u.test(item.name));
 }
 
 function splitSteps(text) {

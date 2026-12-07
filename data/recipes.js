@@ -362,8 +362,8 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-04",
-        "name": "花椒粒",
-        "label": "花椒粒1/2—1又1/2汤匙，磨成粉用于炒制，另取少许可选作装饰",
+        "name": "花椒",
+        "label": "花椒1/2—1又1/2汤匙，磨成粉用于炒制，另取少许可选作装饰",
         "isCore": false
       },
       {
@@ -398,14 +398,8 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-10",
-        "name": "嫩豆腐",
-        "label": "嫩豆腐约454克，切约2.5厘米方块",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-11",
-        "name": "清水",
-        "label": "清水1/4杯",
+        "name": "豆腐",
+        "label": "豆腐约454克（选嫩豆腐），切成约2.5厘米的块",
         "isCore": false
       },
       {
@@ -579,12 +573,6 @@ window.YANHUO_RECIPES = [
         "isCore": false
       },
       {
-        "id": "ingredient-07",
-        "name": "清水",
-        "label": "清水1又1/2汤匙（腌肉用）",
-        "isCore": false
-      },
-      {
         "id": "ingredient-08",
         "name": "米醋",
         "label": "米醋1又1/2汤匙（调汁用）",
@@ -606,12 +594,6 @@ window.YANHUO_RECIPES = [
         "id": "ingredient-11",
         "name": "料酒",
         "label": "料酒1/2汤匙（调汁用）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-12",
-        "name": "清水",
-        "label": "清水1杯（调汁用）",
         "isCore": false
       },
       {
@@ -666,12 +648,6 @@ window.YANHUO_RECIPES = [
         "id": "ingredient-21",
         "name": "葱",
         "label": "葱1根，切碎",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-22",
-        "name": "清水",
-        "label": "清水少许（锅太干时按需加数滴）",
         "isCore": false
       }
     ],
@@ -1043,8 +1019,8 @@ window.YANHUO_RECIPES = [
     "ingredients": [
       {
         "id": "ingredient-01",
-        "name": "带皮偏瘦五花肉",
-        "label": "带皮偏瘦五花肉约680克",
+        "name": "五花肉",
+        "label": "五花肉约680克（带皮，选偏瘦的）",
         "isCore": true
       },
       {
@@ -1056,7 +1032,7 @@ window.YANHUO_RECIPES = [
       {
         "id": "ingredient-03",
         "name": "冰糖",
-        "label": "冰糖2汤匙（或白砂糖）",
+        "label": "冰糖2汤匙（或白糖）",
         "isCore": false
       },
       {
@@ -1076,12 +1052,6 @@ window.YANHUO_RECIPES = [
         "name": "老抽",
         "label": "老抽1汤匙",
         "isCore": false
-      },
-      {
-        "id": "ingredient-07",
-        "name": "清水",
-        "label": "清水2—3杯（炖煮用，另备适量用于焯肉及锅干时补水）",
-        "isCore": false
       }
     ],
     "steps": [
@@ -1099,7 +1069,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-02",
-        "instruction": "洗净的炒锅或锅置于小火，加入2汤匙食用油和2汤匙冰糖（或白砂糖）；待糖融化后放入焯好的五花肉，转中火煎至肉块表面微微上色。",
+        "instruction": "洗净的炒锅或锅置于小火，加入2汤匙食用油和2汤匙冰糖（或白糖）；待糖融化后放入焯好的五花肉，转中火煎至肉块表面微微上色。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -1232,12 +1202,6 @@ window.YANHUO_RECIPES = [
         "id": "ingredient-09",
         "name": "淀粉",
         "label": "淀粉1勺（腌料）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-10",
-        "name": "清水",
-        "label": "清水3勺（酱汁）",
         "isCore": false
       },
       {
@@ -1561,20 +1525,20 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-03",
-        "name": "大鸡蛋",
-        "label": "大鸡蛋2个，打散",
+        "name": "鸡蛋",
+        "label": "鸡蛋2个，打散",
         "isCore": true
       },
       {
         "id": "ingredient-04",
-        "name": "鲜虾",
-        "label": "鲜虾110克（40—60号，去壳去虾线）",
+        "name": "虾",
+        "label": "虾110克，去壳去虾线",
         "isCore": true
       },
       {
         "id": "ingredient-05",
-        "name": "中等大小洋葱",
-        "label": "中等大小洋葱1个，切细丁",
+        "name": "洋葱",
+        "label": "洋葱1个（中等大小），切细丁",
         "isCore": false
       },
       {
@@ -1585,8 +1549,8 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-07",
-        "name": "中式叉烧",
-        "label": "中式叉烧1/2杯（约110克），切丁",
+        "name": "叉烧",
+        "label": "叉烧1/2杯（约110克），切丁",
         "isCore": false
       },
       {
@@ -1632,21 +1596,9 @@ window.YANHUO_RECIPES = [
         "isCore": false
       },
       {
-        "id": "ingredient-15",
-        "name": "煮饭用清水",
-        "label": "煮饭用清水适量（比米包装说明略少）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-16",
-        "name": "焯虾用沸水",
-        "label": "焯虾用沸水适量",
-        "isCore": false
-      },
-      {
         "id": "ingredient-17",
-        "name": "清水或鸡汤",
-        "label": "清水或鸡汤少量（米饭偏干时可选）",
+        "name": "鸡汤",
+        "label": "鸡汤少量（米饭偏干时可选，也可用清水）",
         "isCore": false
       },
       {
@@ -1679,7 +1631,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-03",
-        "instruction": "炒锅以中高火烧热，加入1汤匙食用油，倒入打散的2个大鸡蛋，轻轻翻折炒散，避免焦煳，再将炒蛋盛回碗中。另备一锅沸水，将110克去壳去虾线的鲜虾焯水，沥干备用。",
+        "instruction": "炒锅以中高火烧热，加入1汤匙食用油，倒入打散的2个鸡蛋，轻轻翻折炒散，避免焦煳，再将炒蛋盛回碗中。另备一锅沸水，将110克去壳去虾线的虾焯水，沥干备用。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -1689,7 +1641,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-04",
-        "instruction": "炒锅转大火烧热，加入剩余2汤匙食用油和洋葱丁，翻炒至洋葱透明。加入切丁的火腿和中式叉烧，翻炒30秒。",
+        "instruction": "炒锅转大火烧热，加入剩余2汤匙食用油和洋葱丁，翻炒至洋葱透明。加入切丁的火腿和叉烧，翻炒30秒。",
         "duration": 30,
         "heat": "high",
         "timerRequired": false,
@@ -1798,13 +1750,13 @@ window.YANHUO_RECIPES = [
       {
         "id": "ingredient-01",
         "name": "鲈鱼",
-        "label": "鲈鱼（日本真鲈、花鲈）750克",
+        "label": "鲈鱼750克",
         "isCore": true
       },
       {
         "id": "ingredient-02",
-        "name": "小米辣",
-        "label": "小米辣2个",
+        "name": "小米椒",
+        "label": "小米椒2个",
         "isCore": true
       },
       {
@@ -1854,24 +1806,6 @@ window.YANHUO_RECIPES = [
         "name": "食用油",
         "label": "食用油30克",
         "isCore": false
-      },
-      {
-        "id": "ingredient-11",
-        "name": "纯净水",
-        "label": "纯净水2汤匙",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-12",
-        "name": "冰水",
-        "label": "冰水适量（浸泡葱丝）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-13",
-        "name": "蒸锅用水",
-        "label": "蒸锅用水适量",
-        "isCore": false
       }
     ],
     "steps": [
@@ -1889,7 +1823,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-02",
-        "instruction": "将30克葱洗净切成长细丝，泡入适量冰水；10克姜分别切丝、切片，小米辣2个切圈。",
+        "instruction": "将30克葱洗净切成长细丝，泡入适量冰水；10克姜分别切丝、切片，小米椒2个切圈。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -1949,7 +1883,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-07",
-        "instruction": "鱼蒸好后取出，倒掉蒸出的水，拿掉原先的葱姜丝，再重新放上葱姜丝和小米辣圈。",
+        "instruction": "鱼蒸好后取出，倒掉蒸出的水，拿掉原先的葱姜丝，再重新放上葱姜丝和小米椒圈。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -2020,8 +1954,8 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-02",
-        "name": "长茄子",
-        "label": "长茄子1个",
+        "name": "茄子",
+        "label": "茄子1个",
         "isCore": true
       },
       {
@@ -2077,18 +2011,12 @@ window.YANHUO_RECIPES = [
         "name": "红薯淀粉",
         "label": "红薯淀粉10克（原料表用量，原文裹茄子步骤写1勺，未注明二者等值）",
         "isCore": false
-      },
-      {
-        "id": "ingredient-12",
-        "name": "清水",
-        "label": "清水半碗",
-        "isCore": false
       }
     ],
     "steps": [
       {
         "id": "step-01",
-        "instruction": "备齐土豆1个、长茄子1个、辣椒1个、蒜4瓣及清单中的其余调料。",
+        "instruction": "备齐土豆1个、茄子1个、辣椒1个、蒜4瓣及清单中的其余调料。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -2100,7 +2028,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-02",
-        "instruction": "土豆洗净、去皮，切成滚刀块；长茄子洗净、去蒂，切成滚刀块；辣椒洗净、去筋、去籽，切大片备用。",
+        "instruction": "土豆洗净、去皮，切成滚刀块；茄子洗净、去蒂，切成滚刀块；辣椒洗净、去筋、去籽，切大片备用。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -2296,8 +2224,8 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-03",
-        "name": "肥五花肉",
-        "label": "肥五花肉（原文未给用量）",
+        "name": "五花肉",
+        "label": "五花肉（选肥一点的，用量未注明）",
         "isCore": true
       },
       {
@@ -2344,26 +2272,14 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-11",
-        "name": "香葱",
-        "label": "香葱（原文未给用量）",
+        "name": "小葱",
+        "label": "小葱（原文未给用量）",
         "isCore": false
       },
       {
         "id": "ingredient-12",
         "name": "干米粉",
         "label": "干米粉（原文未给用量）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-13",
-        "name": "清水",
-        "label": "清水（熬卤水、白水煮肉和泡粉用，原文未给用量）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-14",
-        "name": "开水",
-        "label": "开水（烫米粉用，原文未给用量）",
         "isCore": false
       },
       {
@@ -2478,7 +2394,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-09",
-        "instruction": "所有材料准备好后，用开水烫米粉，加入锅烧、叉烧、酸豆角、香葱、炸好的花生和卤水，拌匀即可；还可另熬一锅骨头汤佐餐。原文未提供炸花生和另熬骨头汤的具体做法。",
+        "instruction": "所有材料准备好后，用开水烫米粉，加入锅烧、叉烧、酸豆角、小葱、炸好的花生和卤水，拌匀即可；还可另熬一锅骨头汤佐餐。原文未提供炸花生和另熬骨头汤的具体做法。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -2656,12 +2572,6 @@ window.YANHUO_RECIPES = [
         "name": "袋装螺蛳粉",
         "label": "袋装螺蛳粉1包（含米粉、螺蛳肉包，螺蛳肉包可能放在配料包中，以及汤料包、酸笋包、花生包、豆皮包、木耳包等配料包和醋包、辣椒油等调味包）",
         "isCore": true
-      },
-      {
-        "id": "ingredient-02",
-        "name": "水",
-        "label": "水1L",
-        "isCore": false
       }
     ],
     "steps": [
@@ -2829,8 +2739,8 @@ window.YANHUO_RECIPES = [
     "ingredients": [
       {
         "id": "ingredient-01",
-        "name": "二刀肉",
-        "label": "二刀肉（臀尖）或带皮五花肉按人数准备：男性每人0.5斤、女性每人0.3斤",
+        "name": "五花肉",
+        "label": "五花肉（带皮，按食量每人约150—250克）",
         "isCore": true
       },
       {
@@ -2885,12 +2795,6 @@ window.YANHUO_RECIPES = [
         "id": "ingredient-10",
         "name": "食用油",
         "label": "食用油适量（滑锅）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-11",
-        "name": "冷水",
-        "label": "冷水适量（煮肉及冷却）",
         "isCore": false
       }
     ],
@@ -3087,12 +2991,6 @@ window.YANHUO_RECIPES = [
         "id": "ingredient-13",
         "name": "食用油",
         "label": "食用油适量（原文未注明用量，炒制及淋油用）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-14",
-        "name": "开水",
-        "label": "开水适量（原文未注明用量，红汤及焯豆芽用）",
         "isCore": false
       }
     ],
@@ -3379,8 +3277,8 @@ window.YANHUO_RECIPES = [
     "ingredients": [
       {
         "id": "ingredient-01",
-        "name": "方块五花肉",
-        "label": "方块五花肉800克",
+        "name": "五花肉",
+        "label": "五花肉800克，切块",
         "isCore": true
       },
       {
@@ -3483,8 +3381,8 @@ window.YANHUO_RECIPES = [
     "ingredients": [
       {
         "id": "ingredient-01",
-        "name": "嫩鸡",
-        "label": "嫩鸡1只约1000克",
+        "name": "鸡",
+        "label": "鸡1只，约1000克（选嫩一点的）",
         "isCore": true
       },
       {
@@ -3679,18 +3577,6 @@ window.YANHUO_RECIPES = [
         "id": "ingredient-16",
         "name": "香油",
         "label": "香油适量（原文未注明用量）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-17",
-        "name": "清水",
-        "label": "清水适量（没过鸡肉，原文未注明定量）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-18",
-        "name": "冰水",
-        "label": "冰水适量（原文未注明用量）",
         "isCore": false
       }
     ],
@@ -3951,12 +3837,6 @@ window.YANHUO_RECIPES = [
         "name": "鸡蛋",
         "label": "鸡蛋1个",
         "isCore": true
-      },
-      {
-        "id": "ingredient-10",
-        "name": "水",
-        "label": "水适量（泡肉用量未注明，调湿淀粉用少量）",
-        "isCore": false
       },
       {
         "id": "ingredient-11",
@@ -4258,8 +4138,8 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-09",
-        "name": "小米辣",
-        "label": "小米辣2个",
+        "name": "小米椒",
+        "label": "小米椒2个",
         "isCore": false
       },
       {
@@ -4273,18 +4153,12 @@ window.YANHUO_RECIPES = [
         "name": "食用油",
         "label": "食用油20克",
         "isCore": false
-      },
-      {
-        "id": "ingredient-12",
-        "name": "水",
-        "label": "水适量（泡粉丝、清洗和蒸制用，原页未注明用量）",
-        "isCore": false
       }
     ],
     "steps": [
       {
         "id": "step-01",
-        "instruction": "准备扇贝、粉丝、大蒜、酱油、蚝油、盐、鸡精、白糖、小米辣、小葱、食用油和水。",
+        "instruction": "准备扇贝、粉丝、大蒜、酱油、蚝油、盐、鸡精、白糖、小米椒、小葱、食用油和水。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -4308,7 +4182,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-03",
-        "instruction": "大蒜切末，小米辣和小葱切圈，备用。",
+        "instruction": "大蒜切末，小米椒和小葱切圈，备用。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -4452,7 +4326,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-15",
-        "instruction": "撒上小米辣圈。",
+        "instruction": "撒上小米椒圈。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -4540,8 +4414,8 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-03",
-        "name": "碎米芽菜",
-        "label": "碎米芽菜15克",
+        "name": "芽菜",
+        "label": "芽菜15克",
         "isCore": true
       },
       {
@@ -4609,18 +4483,12 @@ window.YANHUO_RECIPES = [
         "name": "白胡椒粉",
         "label": "白胡椒粉1克",
         "isCore": false
-      },
-      {
-        "id": "ingredient-15",
-        "name": "清洗用水",
-        "label": "清洗用水（仅用于清洗四季豆，用量未注明）",
-        "isCore": false
       }
     ],
     "steps": [
       {
         "id": "step-01",
-        "instruction": "备齐猪肉末、葱花、姜末、蒜末、碎米芽菜及其余食材，将2个干辣椒去籽后斜切成小段。",
+        "instruction": "备齐猪肉末、葱花、姜末、蒜末、芽菜及其余食材，将2个干辣椒去籽后斜切成小段。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -4704,7 +4572,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-08",
-        "instruction": "放入15克碎米芽菜，炒出香味。",
+        "instruction": "放入15克芽菜，炒出香味。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -4825,8 +4693,8 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-03",
-        "name": "郫县豆瓣酱",
-        "label": "郫县豆瓣酱15克",
+        "name": "豆瓣酱",
+        "label": "豆瓣酱15克",
         "isCore": true
       },
       {
@@ -4857,18 +4725,6 @@ window.YANHUO_RECIPES = [
         "id": "ingredient-08",
         "name": "姜末",
         "label": "姜末5克",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-09",
-        "name": "清水",
-        "label": "清水300毫升（煮粉丝用）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-10",
-        "name": "水",
-        "label": "水适量（泡粉丝用，原文未注明用量）",
         "isCore": false
       },
       {
@@ -4927,7 +4783,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-05",
-        "instruction": "加入郫县豆瓣酱，炒至红油析出。",
+        "instruction": "加入豆瓣酱，炒至红油析出。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -5060,8 +4916,8 @@ window.YANHUO_RECIPES = [
     "ingredients": [
       {
         "id": "ingredient-01",
-        "name": "北豆腐",
-        "label": "北豆腐450克",
+        "name": "豆腐",
+        "label": "豆腐450克（选结实一点的，方便煎）",
         "isCore": true
       },
       {
@@ -5208,12 +5064,6 @@ window.YANHUO_RECIPES = [
         "id": "ingredient-07",
         "name": "盐",
         "label": "盐4克",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-08",
-        "name": "自来水",
-        "label": "自来水适量（冲洗用，原文未注明用量）",
         "isCore": false
       }
     ],
@@ -5447,12 +5297,6 @@ window.YANHUO_RECIPES = [
         "name": "食用油",
         "label": "食用油10—15毫升",
         "isCore": false
-      },
-      {
-        "id": "ingredient-11",
-        "name": "清水",
-        "label": "清水适量（清洗及焯土豆丝用，原文未注明用量）",
-        "isCore": false
       }
     ],
     "steps": [
@@ -5619,12 +5463,6 @@ window.YANHUO_RECIPES = [
         "id": "ingredient-04",
         "name": "盐",
         "label": "盐2克",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-05",
-        "name": "水",
-        "label": "水适量（清洗韭菜用，原文未注明用量）",
         "isCore": false
       }
     ],
@@ -5924,12 +5762,6 @@ window.YANHUO_RECIPES = [
         "isCore": false
       },
       {
-        "id": "ingredient-06",
-        "name": "清水",
-        "label": "清水适量（用于焯水、清洗和煮汤）",
-        "isCore": false
-      },
-      {
         "id": "ingredient-07",
         "name": "葱花",
         "label": "葱花适量",
@@ -6070,20 +5902,8 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-08",
-        "name": "香葱",
-        "label": "香葱1颗",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-09",
-        "name": "水",
-        "label": "水400毫升（煮饭用）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-10",
-        "name": "水",
-        "label": "水适量（淘米及洗青菜用，原文未注明用量）",
+        "name": "小葱",
+        "label": "小葱1颗",
         "isCore": false
       },
       {
@@ -6285,8 +6105,8 @@ window.YANHUO_RECIPES = [
     "ingredients": [
       {
         "id": "ingredient-01",
-        "name": "嫩鸡",
-        "label": "嫩鸡半只约700克",
+        "name": "鸡",
+        "label": "鸡半只，约700克（选嫩一点的）",
         "isCore": true
       },
       {
@@ -6309,8 +6129,8 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-05",
-        "name": "斑斓叶可选",
-        "label": "斑斓叶可选",
+        "name": "斑斓叶",
+        "label": "斑斓叶（可省略）",
         "isCore": true
       },
       {
@@ -6321,8 +6141,8 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-07",
-        "name": "辣椒姜蓉蘸料",
-        "label": "辣椒姜蓉蘸料适量",
+        "name": "蘸料",
+        "label": "蘸料适量（用辣椒和姜调）",
         "isCore": false
       }
     ],
@@ -6349,7 +6169,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-03",
-        "instruction": "鸡肉配鸡油饭、黄瓜及辣椒姜蓉蘸料。",
+        "instruction": "鸡肉配鸡油饭、黄瓜及辣椒和姜调的蘸料。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -6523,8 +6343,8 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-04",
-        "name": "菜码",
-        "label": "菜码总量35克（按喜好通常选4—10种，可选黄瓜、白菜、萝卜等）",
+        "name": "配菜",
+        "label": "配菜35克（黄瓜、白菜、萝卜等任选）",
         "isCore": true
       },
       {
@@ -6550,24 +6370,12 @@ window.YANHUO_RECIPES = [
         "name": "蒜",
         "label": "蒜适量（原文未注明用量及用法）",
         "isCore": false
-      },
-      {
-        "id": "ingredient-09",
-        "name": "水",
-        "label": "水适量（煮面用，原文未注明用量）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-10",
-        "name": "凉水",
-        "label": "凉水适量（过面用，原文未注明用量）",
-        "isCore": false
       }
     ],
     "steps": [
       {
         "id": "step-01",
-        "instruction": "菜码切丝备用。",
+        "instruction": "配菜切丝备用。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -6627,7 +6435,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-07",
-        "instruction": "取第 3 步炸酱，倒入碗中，拌匀。然后取第 1 步菜码，倒入碗中，拌匀。",
+        "instruction": "取第 3 步炸酱，倒入碗中，拌匀。然后取第 1 步切好的配菜，倒入碗中，拌匀。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -6674,7 +6482,7 @@ window.YANHUO_RECIPES = [
     "sourceLimitations": [
       "原文一份供1人食用；预计制作约30分钟，总用时30分钟为约值。",
       "面条按原文择一：挂面150克或普通面条250克；原文推荐普通面条，不推荐龙须等细面。",
-      "菜码总量35克，通常依喜好选4—10种，黄瓜、白菜、萝卜仅为举例，不要求全部使用。",
+      "配菜可以按喜好选，用黄瓜、白菜或萝卜都行。",
       "蒜列在必备原料，但未量化且操作未交代使用方法，不新增蒜的操作。",
       "煮面用水及过面凉水未注明用量，火力与各段时长未量化，不补造。",
       "原文附加内容含并行执行及个人调整酱比例建议，完整保留，不自行优化配比。",
@@ -6712,9 +6520,9 @@ window.YANHUO_RECIPES = [
     "ingredients": [
       {
         "id": "ingredient-01",
-        "name": "热干面特有的碱水面",
-        "label": "热干面特有的碱水面250克",
-        "isCore": false
+        "name": "面条",
+        "label": "面条250克（买做热干面用的碱水面）",
+        "isCore": true
       },
       {
         "id": "ingredient-02",
@@ -6744,7 +6552,7 @@ window.YANHUO_RECIPES = [
         "id": "ingredient-06",
         "name": "肉汤汁",
         "label": "肉汤汁30毫升",
-        "isCore": true
+        "isCore": false
       },
       {
         "id": "ingredient-07",
@@ -6786,18 +6594,6 @@ window.YANHUO_RECIPES = [
         "id": "ingredient-13",
         "name": "鸡精",
         "label": "鸡精0—3克",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-14",
-        "name": "水",
-        "label": "水90毫升（稀释芝麻酱用）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-15",
-        "name": "水",
-        "label": "水适量（煮面用，原文未注明用量）",
         "isCore": false
       }
     ],
@@ -6944,12 +6740,6 @@ window.YANHUO_RECIPES = [
         "isCore": true
       },
       {
-        "id": "ingredient-02",
-        "name": "温水",
-        "label": "温水130毫升",
-        "isCore": false
-      },
-      {
         "id": "ingredient-03",
         "name": "猪肉馅",
         "label": "猪肉馅300克",
@@ -7061,12 +6851,6 @@ window.YANHUO_RECIPES = [
         "isCore": true
       },
       {
-        "id": "ingredient-03",
-        "name": "冷水",
-        "label": "冷水150毫升（和面用，分次加入并按面团状态停止）",
-        "isCore": false
-      },
-      {
         "id": "ingredient-04",
         "name": "香油",
         "label": "香油2—3毫升（和面用）",
@@ -7130,24 +6914,6 @@ window.YANHUO_RECIPES = [
         "id": "ingredient-14",
         "name": "韭菜",
         "label": "韭菜适量（原文未注明用量）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-15",
-        "name": "水",
-        "label": "水约锅高3/4（煮饺用）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-16",
-        "name": "冷水",
-        "label": "冷水每次50毫升（煮饺时加三次）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-17",
-        "name": "水",
-        "label": "水适量（清洗韭菜用，原文未注明用量）",
         "isCore": false
       },
       {
@@ -7526,26 +7292,14 @@ window.YANHUO_RECIPES = [
     "ingredients": [
       {
         "id": "ingredient-01",
-        "name": "未过期的速冻馄饨",
-        "label": "未过期的速冻馄饨12—20个（自带调味料包更佳）",
+        "name": "速冻馄饨",
+        "label": "速冻馄饨12—20个（有自带调料包更方便）",
         "isCore": true
       },
       {
-        "id": "ingredient-02",
-        "name": "水",
-        "label": "水约600毫升（一人份，刚好没过所有馄饨的水量乘2—3倍）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-03",
-        "name": "水",
-        "label": "水适量（下锅前可选过水用，原文未注明用量）",
-        "isCore": false
-      },
-      {
         "id": "ingredient-04",
-        "name": "调味料包按速冻馄饨自带量",
-        "label": "调味料包按速冻馄饨自带量（有料包时使用）",
+        "name": "调料包",
+        "label": "调料包（有就用馄饨自带的）",
         "isCore": true
       },
       {
@@ -7803,18 +7557,6 @@ window.YANHUO_RECIPES = [
         "id": "ingredient-07",
         "name": "葱油酱汁",
         "label": "葱油酱汁15毫升（每份，取前述自制酱汁）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-08",
-        "name": "饮用水",
-        "label": "饮用水1000毫升（每份煮面用）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-09",
-        "name": "水",
-        "label": "水适量（清洗小葱用，原文未注明用量）",
         "isCore": false
       }
     ],
@@ -8094,8 +7836,8 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-10",
-        "name": "淀粉按每",
-        "label": "淀粉按每100克肉配5克",
+        "name": "淀粉",
+        "label": "淀粉5克（每100克肉用量）",
         "isCore": false
       },
       {
@@ -8126,18 +7868,6 @@ window.YANHUO_RECIPES = [
         "id": "ingredient-15",
         "name": "食用油",
         "label": "食用油适量（暖锅后倒出，原文未注明用量）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-16",
-        "name": "水",
-        "label": "水适量（煮豆芽及清洗用，原文未注明用量）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-17",
-        "name": "凉水",
-        "label": "凉水适量（豆芽过凉用，原文未注明用量）",
         "isCore": false
       },
       {
@@ -8645,8 +8375,8 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-05",
-        "name": "白砂糖",
-        "label": "白砂糖5克（不喜甜可去掉）",
+        "name": "白糖",
+        "label": "白糖5克（不喜甜可去掉）",
         "isCore": false
       },
       {
@@ -8684,24 +8414,6 @@ window.YANHUO_RECIPES = [
         "name": "鸡精",
         "label": "鸡精2克",
         "isCore": false
-      },
-      {
-        "id": "ingredient-12",
-        "name": "清水",
-        "label": "清水适量（泡梅菜用，原文未注明用量）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-13",
-        "name": "开水",
-        "label": "开水适量（煮肉用，原文未注明用量）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-14",
-        "name": "水",
-        "label": "水适量（蒸制用，原文未注明用量）",
-        "isCore": false
       }
     ],
     "steps": [
@@ -8737,7 +8449,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-04",
-        "instruction": "将老抽、五香粉、白砂糖均匀涂抹在五花肉表面，放置 15 分钟。",
+        "instruction": "将老抽、五香粉、白糖均匀涂抹在五花肉表面，放置 15 分钟。",
         "duration": 900,
         "heat": null,
         "timerRequired": true,
@@ -8904,8 +8616,8 @@ window.YANHUO_RECIPES = [
     "ingredients": [
       {
         "id": "ingredient-01",
-        "name": "三黄鸡",
-        "label": "三黄鸡1只约1000克",
+        "name": "鸡",
+        "label": "鸡1只，约1000克",
         "isCore": true
       },
       {
@@ -9054,8 +8766,8 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-10",
-        "name": "生粉",
-        "label": "生粉15克",
+        "name": "淀粉",
+        "label": "淀粉15克",
         "isCore": false
       },
       {
@@ -9080,12 +8792,6 @@ window.YANHUO_RECIPES = [
         "id": "ingredient-14",
         "name": "味精",
         "label": "味精10克",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-15",
-        "name": "水",
-        "label": "水（泡陈皮与蒸锅用，用量未注明）",
         "isCore": false
       }
     ],
@@ -9186,7 +8892,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-09",
-        "instruction": "加入少量高汤、15克生粉和腌制用的花生油，充分搅拌均匀，腌制20分钟备用。高汤与花生油各次用量原文未注明，花生油需留出最后淋热油的部分。",
+        "instruction": "加入少量高汤、15克淀粉和腌制用的花生油，充分搅拌均匀，腌制20分钟备用。高汤与花生油各次用量原文未注明，花生油需留出最后淋热油的部分。",
         "duration": 1200,
         "heat": null,
         "timerRequired": true,
@@ -9309,8 +9015,8 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-09",
-        "name": "大蒜白色部分",
-        "label": "大蒜白色部分适量（原文指代不明，未注明用量）",
+        "name": "大蒜",
+        "label": "大蒜适量（原文未注明用量）",
         "isCore": false
       },
       {
@@ -9321,26 +9027,14 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-11",
-        "name": "大蒜叶",
-        "label": "大蒜叶适量（原文未注明用量）",
+        "name": "蒜叶",
+        "label": "蒜叶适量（原文未注明用量）",
         "isCore": false
       },
       {
         "id": "ingredient-12",
         "name": "淡盐水",
         "label": "淡盐水适量（泡花菜用，原文未注明用量及浓度）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-13",
-        "name": "水",
-        "label": "水适量（清洗及焯水用，原文未注明用量）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-14",
-        "name": "冷水",
-        "label": "冷水适量（冲淋用，原文未注明用量）",
         "isCore": false
       }
     ],
@@ -9367,7 +9061,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-03",
-        "instruction": "五花肉切成薄片，将大蒜白色部分切下，用刀背拍扁，小红辣椒切成段。",
+        "instruction": "五花肉切成薄片，将大蒜用刀背拍扁，小红辣椒切成段。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -9427,7 +9121,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-09",
-        "instruction": "把大蒜叶部分切成段，放入锅中，翻炒几下后，关火盖上盖子焖 1 分钟即可。",
+        "instruction": "把蒜叶部分切成段，放入锅中，翻炒几下后，关火盖上盖子焖 1 分钟即可。",
         "duration": 60,
         "heat": null,
         "timerRequired": false,
@@ -9559,12 +9253,6 @@ window.YANHUO_RECIPES = [
         "isCore": false
       },
       {
-        "id": "ingredient-08",
-        "name": "清水",
-        "label": "清水300克（原文另要求没过娃娃菜，两项指示均保留）",
-        "isCore": false
-      },
-      {
         "id": "ingredient-09",
         "name": "蚝油",
         "label": "蚝油适量（原文未注明用量）",
@@ -9598,12 +9286,6 @@ window.YANHUO_RECIPES = [
         "id": "ingredient-14",
         "name": "食用油",
         "label": "食用油适量（热锅后倒出，再重新倒一点油，两次用量均未注明）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-15",
-        "name": "水",
-        "label": "水适量（清洗及焯娃娃菜用，原文未注明用量）",
         "isCore": false
       }
     ],
@@ -9794,14 +9476,14 @@ window.YANHUO_RECIPES = [
     "ingredients": [
       {
         "id": "ingredient-01",
-        "name": "青茄子",
-        "label": "青茄子（数量=份数×0.7个）",
+        "name": "茄子",
+        "label": "茄子（数量=份数×0.7个）",
         "isCore": true
       },
       {
         "id": "ingredient-02",
-        "name": "青辣椒",
-        "label": "青辣椒（数量=份数×0.5个）",
+        "name": "青椒",
+        "label": "青椒（数量=份数×0.5个）",
         "isCore": true
       },
       {
@@ -9837,7 +9519,7 @@ window.YANHUO_RECIPES = [
       {
         "id": "ingredient-08",
         "name": "面粉",
-        "label": "面粉（用量=青茄子数量×150克）",
+        "label": "面粉（用量=茄子数量×150克）",
         "isCore": false
       },
       {
@@ -9875,36 +9557,12 @@ window.YANHUO_RECIPES = [
         "name": "食用油",
         "label": "食用油（炒制用量=份数×5克）",
         "isCore": false
-      },
-      {
-        "id": "ingredient-15",
-        "name": "水",
-        "label": "水少量（面糊初次加入）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-16",
-        "name": "水",
-        "label": "水30克（加淀粉后加入）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-17",
-        "name": "水",
-        "label": "水（烧制水面高度为锅内食材的0.8倍）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-18",
-        "name": "水",
-        "label": "水适量（清洗用，原文未注明用量）",
-        "isCore": false
       }
     ],
     "steps": [
       {
         "id": "step-01",
-        "instruction": "青茄子、青辣椒、番茄、洋葱、大葱洗净。",
+        "instruction": "茄子、青椒、番茄、洋葱、大葱洗净。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -9914,7 +9572,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-02",
-        "instruction": "大葱切 5 毫米宽的葱花，大蒜去皮并拍碎，番茄切 6 立方厘米的块，青辣椒、洋葱切 5g 的块。",
+        "instruction": "大葱切 5 毫米宽的葱花，大蒜去皮并拍碎，番茄切 6 立方厘米的块，青椒、洋葱切 5g 的块。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -9984,7 +9642,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-09",
-        "instruction": "加入（份数 * 5）g 的油，放入大蒜、葱花，翻炒 15 秒，放入青辣椒块翻炒 30 秒，放入番茄翻炒 30 秒。",
+        "instruction": "加入（份数 * 5）g 的油，放入大蒜、葱花，翻炒 15 秒，放入青椒块翻炒 30 秒，放入番茄翻炒 30 秒。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -10176,24 +9834,6 @@ window.YANHUO_RECIPES = [
         "name": "盐",
         "label": "盐适量（按口味，原文未注明用量）",
         "isCore": false
-      },
-      {
-        "id": "ingredient-14",
-        "name": "水",
-        "label": "水2升（炖肉用）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-15",
-        "name": "冷水",
-        "label": "冷水适量（焯肉用，原文未注明用量）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-16",
-        "name": "水",
-        "label": "水适量（冲洗牛肉用，原文未注明用量）",
-        "isCore": false
       }
     ],
     "steps": [
@@ -10344,8 +9984,8 @@ window.YANHUO_RECIPES = [
     "ingredients": [
       {
         "id": "ingredient-01",
-        "name": "干紫菜",
-        "label": "干紫菜10克（喜欢可多放些）",
+        "name": "紫菜",
+        "label": "紫菜10克（喜欢可多放些）",
         "isCore": true
       },
       {
@@ -10358,12 +9998,6 @@ window.YANHUO_RECIPES = [
         "id": "ingredient-03",
         "name": "盐",
         "label": "盐2克",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-04",
-        "name": "清水",
-        "label": "清水1.5升（煮汤用）",
         "isCore": false
       },
       {
@@ -10401,18 +10035,12 @@ window.YANHUO_RECIPES = [
         "name": "淀粉",
         "label": "淀粉2克（喜欢浓稠可选）",
         "isCore": false
-      },
-      {
-        "id": "ingredient-11",
-        "name": "清水",
-        "label": "清水适量（泡紫菜用，原文未注明用量）",
-        "isCore": false
       }
     ],
     "steps": [
       {
         "id": "step-01",
-        "instruction": "干紫菜用清水泡 15 分钟，捞起沥干水分备用。",
+        "instruction": "紫菜用清水泡 15 分钟，捞起沥干水分备用。",
         "duration": 900,
         "heat": null,
         "timerRequired": true,
@@ -10544,8 +10172,8 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-02",
-        "name": "去心莲子",
-        "label": "去心莲子20克",
+        "name": "莲子",
+        "label": "莲子20克，去芯",
         "isCore": true
       },
       {
@@ -10564,18 +10192,6 @@ window.YANHUO_RECIPES = [
         "id": "ingredient-05",
         "name": "冰糖",
         "label": "冰糖10—20克（分两次各5—10克加入）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-06",
-        "name": "水",
-        "label": "水600毫升（熬煮用）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-07",
-        "name": "清水",
-        "label": "清水适量（浸泡及清洗用，原文未注明用量）",
         "isCore": false
       }
     ],
@@ -10745,7 +10361,7 @@ window.YANHUO_RECIPES = [
       {
         "id": "ingredient-03",
         "name": "洋葱",
-        "label": "洋葱大半个（约150克，通常约肉重两倍，可用洋葱）",
+        "label": "洋葱大半个（约150克）",
         "isCore": false
       },
       {
@@ -10758,12 +10374,6 @@ window.YANHUO_RECIPES = [
         "id": "ingredient-05",
         "name": "食用油",
         "label": "食用油10—15毫升",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-06",
-        "name": "水",
-        "label": "水适量（煮面用，原文未注明用量）",
         "isCore": false
       }
     ],
@@ -10913,7 +10523,6 @@ window.YANHUO_RECIPES = [
       "上游为意式肉酱面，采用成品意大利面酱和肉末的快捷版本，保持本记录名称及英文身份字段，不沿用旧记录自熬博洛尼亚肉酱配方。",
       "原文一份够2人，熟练后15分钟可端上桌，总用时15分钟仅适用于该熟练条件，不保证初学者完成时间。",
       "肉沫80克未限定动物种类，不指定牛肉或猪肉；食用油也未限定品种。",
-      "洋葱保留大半个约150克及通常约肉重两倍的说明，不据此改算为160克；白洋葱可用紫洋葱替代。",
       "面条等待6—12分钟需以包装标注及不同粗细调整，原文提醒同时备菜时注意煮面时间。",
       "意大利面酱300克为成品意面酱，来源明确区别于普通番茄沙司，不替换为番茄酱或番茄罐头。",
       "煮面用水未量化，不补造；3张图片为成品与附加意面及意面酱说明图片，保留原位置，不伪造步骤映射。"
@@ -10967,8 +10576,8 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-04",
-        "name": "罗勒叶",
-        "label": "罗勒叶10片",
+        "name": "罗勒",
+        "label": "罗勒10片",
         "isCore": false
       },
       {
@@ -11120,26 +10729,20 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-13",
-        "name": "预制牛排酱汁",
-        "label": "预制牛排酱汁适量（可选，原文未注明用量）",
+        "name": "牛排酱汁",
+        "label": "牛排酱汁适量（可选，原文未注明用量）",
         "isCore": false
       },
       {
         "id": "ingredient-14",
-        "name": "小米辣",
-        "label": "小米辣适量（附加可选调味，原文未注明用量）",
+        "name": "小米椒",
+        "label": "小米椒适量（附加可选调味，原文未注明用量）",
         "isCore": false
       },
       {
         "id": "ingredient-15",
-        "name": "烤肉调味盐",
-        "label": "烤肉调味盐适量（附加替代调味选项，原文未注明用量）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-16",
-        "name": "水",
-        "label": "水适量（洗配菜及可选煮土豆用，原文未注明用量）",
+        "name": "调味盐",
+        "label": "调味盐适量（附加替代调味选项，原文未注明用量）",
         "isCore": false
       }
     ],
@@ -11176,7 +10779,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-04",
-        "instruction": "牛排的预处理：对于肉眼牛排（见如何选择不同种类的牛排），使用厨房剪刀竖直插入到肉眼牛排中心的结缔组织，剪 1-2 刀。这是因为肉眼牛排的“肉眼”（即这块结缔组织）在高温下会剧烈收缩导致牛排变形，使得牛排无法均匀受热。 对于西冷牛排，如果您不喜欢西冷牛排边上的油脂，可以用刀慢慢将其剔除。 随后，使用厨房纸包裹牛排，将牛排上附着的水全部吸干，直至牛排放在案板上拿起后不留下明显水渍即可。烹饪条件：  注：本过程适用于制作 2-3cm 厚、5-7 成熟的牛排。如果您喜欢不同的熟度，考虑将前半部分煎制时间在此基础上增加或缩短 20-30%。",
+        "instruction": "牛排上如果有明显的筋膜，可以剪开一两处，防止煎的时候缩起来。边上的肥肉也可以按喜好切去一部分。 随后，使用厨房纸包裹牛排，将牛排上附着的水全部吸干，直至牛排放在案板上拿起后不留下明显水渍即可。烹饪条件：  注：本过程适用于制作 2-3cm 厚、5-7 成熟的牛排。如果您喜欢不同的熟度，考虑将前半部分煎制时间在此基础上增加或缩短 20-30%。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -11236,7 +10839,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-10",
-        "instruction": "翻面，再煎制 1.5 分钟。 对于西冷牛排和菲力牛排，您需要使用筷子或者锅铲将牛排竖起来，煎它的侧面约 30 秒。",
+        "instruction": "翻面，再煎制 1.5 分钟。 如果牛排厚，用夹子夹住竖起来，把侧面也煎约30秒。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -11385,8 +10988,8 @@ window.YANHUO_RECIPES = [
       "大蒜计算列1个约25—30克、实际用量约5—10克，但操作留5—8个大蒜瓣，计量不一致，全部保留不自行取舍或换算。",
       "原过程适用于2—3厘米厚、5—7成熟牛排，熟度与厚薄调整、立即下锅不提前腌制、擦干及淋油观察等条件完整保留，不补造中心温度。",
       "配菜来源推荐芦笋、口蘑、小番茄、小土豆择1—2种，量化清单分别保留各选项，不要求全部使用。",
-      "原料香草可选，规范步骤按原文百里香路线保留；附加其他调味和小米辣蒜片橄榄油做法保存在原文，不替换主流程。",
-      "水煮土豆及洗配菜所用水未量化；可选预制牛排酱汁、芦笋、迷迭香、小米辣及替代烤肉调味盐无用量，不补造。"
+      "百里香是可选的，手边没有也可以只用黄油和大蒜。",
+      "牛排酱汁、芦笋、迷迭香和小米椒都可以按喜好选，用量也可按口味调整。"
     ],
     "imageThumb": "assets/dishes/thumbnails/18-beef-steak.jpg",
     "imageFull": "assets/dishes/ai/18-beef-steak.png",
@@ -11431,8 +11034,8 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-03",
-        "name": "质地结实的面包",
-        "label": "质地结实的面包3杯（切成约1.9厘米方丁）",
+        "name": "面包",
+        "label": "面包3杯（选结实一点的，切成约2厘米的小方块）",
         "isCore": true
       },
       {
@@ -11455,8 +11058,8 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-07",
-        "name": "大鸡蛋蛋黄",
-        "label": "大鸡蛋蛋黄1个",
+        "name": "蛋黄",
+        "label": "蛋黄1个",
         "isCore": true
       },
       {
@@ -11467,14 +11070,14 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-09",
-        "name": "凤尾鱼",
-        "label": "凤尾鱼2—6条",
+        "name": "腌小鱼",
+        "label": "腌小鱼2—6条（可买罐装凤尾鱼）",
         "isCore": false
       },
       {
         "id": "ingredient-10",
-        "name": "伍斯特酱",
-        "label": "伍斯特酱1茶匙（5毫升）",
+        "name": "酸辣调味汁",
+        "label": "酸辣调味汁1茶匙（5毫升）",
         "isCore": false
       },
       {
@@ -11487,12 +11090,6 @@ window.YANHUO_RECIPES = [
         "id": "ingredient-12",
         "name": "生菜",
         "label": "生菜2棵（只取内叶，大叶撕小，小叶完整）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-13",
-        "name": "冷水",
-        "label": "冷水适量（冲洗生菜用）",
         "isCore": false
       }
     ],
@@ -11523,7 +11120,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-03",
-        "instruction": "趁面包丁烘烤时制作酱汁。将1个大鸡蛋蛋黄、1汤匙（15毫升）柠檬汁、2—6条凤尾鱼、1茶匙（5毫升）伍斯特酱、步骤1留存的蒜末和1/4杯帕尔马干酪放入刚好容纳手持搅拌器头的杯底，也可放入食品料理机底部。开动机器，缓缓淋入1/3杯（80毫升）菜籽油，直至形成细滑的乳化酱汁。倒入中碗，持续用手动打蛋器搅拌，缓缓淋入剩余1/4杯（60毫升）橄榄油，以适量盐和黑胡椒充分调味。橄榄油应在乳化后手动搅入，避免电动搅打造成苦味。凤尾鱼和伍斯特酱的用量可按口味调整。来源生蛋提示：怀孕期间或对生蛋安全有顾虑时，可购买已巴氏杀菌的鸡蛋；来源另给出用低温循环器在57℃（135°F）处理鸡蛋2小时的家庭选项。",
+        "instruction": "趁面包丁烘烤时制作酱汁。将1个蛋黄、1汤匙（15毫升）柠檬汁、2—6条腌小鱼、1茶匙（5毫升）酸辣调味汁、步骤1留存的蒜末和1/4杯帕尔马干酪放入刚好容纳手持搅拌器头的杯底，也可放入食品料理机底部。开动机器，缓缓淋入1/3杯（80毫升）菜籽油，直至形成细滑的乳化酱汁。倒入中碗，持续用手动打蛋器搅拌，缓缓淋入剩余1/4杯（60毫升）橄榄油，以适量盐和黑胡椒充分调味。橄榄油应在乳化后手动搅入，避免电动搅打造成苦味。腌小鱼和酸辣调味汁的用量可按口味调整。来源生蛋提示：怀孕期间或对生蛋安全有顾虑时，可购买已巴氏杀菌的鸡蛋；来源另给出用低温循环器在57℃（135°F）处理鸡蛋2小时的家庭选项。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -11713,7 +11310,7 @@ window.YANHUO_RECIPES = [
       {
         "id": "ingredient-02",
         "name": "洋葱",
-        "label": "洋葱1.4千克（洋葱或混合洋葱，切约3.2毫米厚片）",
+        "label": "洋葱1.4千克，切成约3.2毫米厚的片",
         "isCore": false
       },
       {
@@ -11730,14 +11327,14 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-05",
-        "name": "干雪莉酒",
-        "label": "干雪莉酒120毫升（如Amontillado，可选味美思、白葡萄酒、红葡萄酒或波特酒替代，替代用量来源未给出）",
+        "name": "白葡萄酒",
+        "label": "白葡萄酒120毫升",
         "isCore": true
       },
       {
         "id": "ingredient-06",
         "name": "高汤",
-        "label": "高汤1.8升（自制牛高汤，或自制鸡高汤，或低钠市售鸡高汤）",
+        "label": "高汤1.8升（牛肉汤或鸡汤都可以）",
         "isCore": false
       },
       {
@@ -11748,9 +11345,9 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-08",
-        "name": "月桂叶",
-        "label": "月桂叶1片",
-        "isCore": true
+        "name": "香叶",
+        "label": "香叶1片",
+        "isCore": false
       },
       {
         "id": "ingredient-09",
@@ -11766,9 +11363,9 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-11",
-        "name": "乡村面包",
-        "label": "乡村面包8片（与碗口大小相称，烤至酥脆）",
-        "isCore": false
+        "name": "面包",
+        "label": "面包8片（选结实一点的，切到和碗口差不多大）",
+        "isCore": true
       },
       {
         "id": "ingredient-12",
@@ -11784,21 +11381,15 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-14",
-        "name": "细香葱末",
-        "label": "细香葱末2汤匙（装饰用）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-15",
-        "name": "清水",
-        "label": "清水15毫升（每次在锅底洋葱汁液将要焦煳时使用）",
+        "name": "葱花",
+        "label": "葱花2汤匙（装饰用）",
         "isCore": false
       }
     ],
     "steps": [
       {
         "id": "step-01",
-        "instruction": "将1.4千克洋葱切成约3.2毫米厚片。洋葱适合这道汤，也可混用洋葱、甜洋葱（如Vidalia）、洋葱和红葱头，以增加风味层次。在一个大不锈钢汤锅，或两个大不锈钢或铸铁平底锅中，以中高火融化90克黄油至起泡。加入洋葱，偶尔翻动，炒约8分钟至变软；转中低火，经常翻动，继续炒1—2小时，至洋葱非常软、甘甜且呈浓郁金棕色，避免炒得过深而发苦。焦糖化速度会随锅具、批量和脂肪而变化。若锅底褐色洋葱汁液将要焦煳，加入15毫升清水，刮起褐色附着物，再继续炒，必要时按此方法加水。用适量盐和黑胡椒调味。",
+        "instruction": "将1.4千克洋葱切成约3.2毫米厚片。在一个大不锈钢汤锅，或两个大不锈钢或铸铁平底锅中，以中高火融化90克黄油至起泡。加入洋葱，偶尔翻动，炒约8分钟至变软；转中低火，经常翻动，继续炒1—2小时，至洋葱非常软、甘甜且呈浓郁金棕色，避免炒得过深而发苦。焦糖化速度会随锅具、批量和脂肪而变化。若锅底褐色洋葱汁液将要焦煳，加入15毫升清水，刮起褐色附着物，再继续炒，必要时按此方法加水。用适量盐和黑胡椒调味。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -11810,7 +11401,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-02",
-        "instruction": "加入120毫升干雪莉酒，煮至微沸，同时刮起锅底褐色附着物。若用了两个平底锅，将雪莉酒分加至两锅，再把两锅中的洋葱和液体刮入一个汤锅或荷兰锅，继续煮约3分钟，至酒精气味基本散去。雪莉酒也可用味美思（vermouth）、白葡萄酒、红葡萄酒或波特酒替代，来源未列出各替代用量。加入1.8升高汤、2枝百里香和1片月桂叶，升至中高火，煮到微沸，再调低火力，保持微沸20分钟。高汤优先用自制牛高汤，也可用自制鸡高汤或低钠市售鸡高汤。",
+        "instruction": "加入120毫升白葡萄酒，煮至微沸，同时刮起锅底褐色附着物。若用了两个平底锅，把白葡萄酒分到两个锅里，再把两锅中的洋葱和液体刮入一个汤锅或荷兰锅，继续煮约3分钟，至酒精气味基本散去。加入1.8升高汤、2枝百里香和1片香叶，升至中高火，煮到微沸，再调低火力，保持微沸20分钟。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -11822,7 +11413,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-03",
-        "instruction": "加入5毫升苹果醋；如选用鱼露，此时一并加入5毫升鱼露。以适量盐和黑胡椒调味，取出并丢弃百里香枝和月桂叶。鱼露、苹果醋和雪莉酒可增加汤底的风味层次。",
+        "instruction": "加入5毫升苹果醋；如选用鱼露，此时一并加入5毫升鱼露。以适量盐和黑胡椒调味，取出并丢弃百里香枝和香叶。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -11834,7 +11425,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-04",
-        "instruction": "将8片与碗口大小相称的乡村面包烤至酥脆。预热烤箱上火，将烤架调至最上层。用另取的适量黄油涂抹烤面包片，再用1瓣大蒜擦至有香气。在4个可入烤箱的汤碗底部各舀少量汤汁，先用其中4片烤面包，每碗各放1片，撒一些磨碎的格鲁耶尔干酪。继续舀入汤和洋葱，至接近碗满，再将剩余4片烤面包各放1片入碗，向下轻压至几乎浸入汤中。覆盖余下的干酪，将4个汤碗放在有边沿的烤盘上，用上火烤至干酪融化且局部呈棕色，最后撒上2汤匙细香葱末，即可食用。",
+        "instruction": "将8片和碗口差不多大的面包烤至酥脆。预热烤箱上火，将烤架调至最上层。用另取的适量黄油涂抹烤面包片，再用1瓣大蒜擦至有香气。在4个可入烤箱的汤碗底部各舀少量汤汁，先用其中4片烤面包，每碗各放1片，撒一些磨碎的格鲁耶尔干酪。继续舀入汤和洋葱，至接近碗满，再将剩余4片烤面包各放1片入碗，向下轻压至几乎浸入汤中。覆盖余下的干酪，将4个汤碗放在有边沿的烤盘上，用上火烤至干酪融化且局部呈棕色，最后撒上2汤匙葱花，即可食用。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -11887,8 +11478,8 @@ window.YANHUO_RECIPES = [
     "ingredients": [
       {
         "id": "ingredient-01",
-        "name": "鳕鱼柳",
-        "label": "鳕鱼柳400克",
+        "name": "鳕鱼",
+        "label": "鳕鱼400克",
         "isCore": true
       },
       {
@@ -11929,8 +11520,8 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-08",
-        "name": "塔塔酱",
-        "label": "塔塔酱适量",
+        "name": "酸黄瓜蛋黄酱",
+        "label": "酸黄瓜蛋黄酱适量",
         "isCore": false
       }
     ],
@@ -11957,7 +11548,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-03",
-        "instruction": "炸至金黄熟透，配薯条、柠檬和塔塔酱。",
+        "instruction": "炸至金黄熟透，配薯条、柠檬和酸黄瓜蛋黄酱。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -11998,8 +11589,8 @@ window.YANHUO_RECIPES = [
     "ingredients": [
       {
         "id": "ingredient-01",
-        "name": "短粒米",
-        "label": "短粒米300克",
+        "name": "大米",
+        "label": "大米300克（选米粒较短的）",
         "isCore": true
       },
       {
@@ -12115,8 +11706,8 @@ window.YANHUO_RECIPES = [
     "ingredients": [
       {
         "id": "ingredient-01",
-        "name": "德式香肠",
-        "label": "德式香肠6根",
+        "name": "香肠",
+        "label": "香肠6根",
         "isCore": true
       },
       {
@@ -12446,8 +12037,8 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-05",
-        "name": "大鸡蛋",
-        "label": "大鸡蛋2个",
+        "name": "鸡蛋",
+        "label": "鸡蛋2个",
         "isCore": true
       },
       {
@@ -12472,12 +12063,6 @@ window.YANHUO_RECIPES = [
         "id": "ingredient-09",
         "name": "黑胡椒",
         "label": "黑胡椒1茶匙（磨至中粗，另备适量装盘）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-10",
-        "name": "清水",
-        "label": "清水适量（煮面用，另预留120毫升煮面水）",
         "isCore": false
       }
     ],
@@ -12506,7 +12091,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-03",
-        "instruction": "在大号金属耐热搅拌碗中，将2个大鸡蛋的全蛋液、6个蛋黄、25克磨碎的佩科里诺罗马诺芝士、25克磨碎的帕玛森芝士和1茶匙中粗黑胡椒充分搅匀；选用能架在煮面锅上且碗底不碰水的碗。",
+        "instruction": "在大号金属耐热搅拌碗中，将2个鸡蛋的全蛋液、6个蛋黄、25克磨碎的佩科里诺罗马诺芝士、25克磨碎的帕玛森芝士和1茶匙中粗黑胡椒充分搅匀；选用能架在煮面锅上且碗底不碰水的碗。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -12595,8 +12180,8 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-03",
-        "name": "全脂牛奶",
-        "label": "全脂牛奶700毫升",
+        "name": "牛奶",
+        "label": "牛奶700毫升",
         "isCore": true
       },
       {
@@ -12620,7 +12205,7 @@ window.YANHUO_RECIPES = [
       {
         "id": "ingredient-07",
         "name": "千层面片",
-        "label": "千层面片900克（鲜面片可选自制普通鸡蛋或菠菜面片、或市售鲜面片，干面片可选2盒，每盒450克，普通或免煮路线仅选一种，可能用不完全部面片）",
+        "label": "千层面片900克（买普通市售面片即可，部分面片含鸡蛋）",
         "isCore": false
       },
       {
@@ -12640,30 +12225,12 @@ window.YANHUO_RECIPES = [
         "name": "帕玛森芝士",
         "label": "帕玛森芝士85克，磨碎",
         "isCore": false
-      },
-      {
-        "id": "ingredient-11",
-        "name": "清水",
-        "label": "清水适量（普通面片煮制用）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-12",
-        "name": "冰水",
-        "label": "冰水适量（普通面片过冷用）",
-        "isCore": false
-      },
-      {
-        "id": "ingredient-13",
-        "name": "温水",
-        "label": "温水适量（仅免煮面片浸泡用）",
-        "isCore": false
       }
     ],
     "steps": [
       {
         "id": "step-01",
-        "instruction": "小锅置于中高火，融化60克黄油，不让黄油变褐；用打蛋器拌入35克面粉，搅成糊状，边搅边炒约1分钟，至生面粉气味消失。持续搅打，将700毫升全脂牛奶以细流倒入，或每次加几汤匙、分次加入；锅的边角也要搅到，使酱汁均匀。混合物会先明显变稠，待牛奶全部加入后重新变稀。",
+        "instruction": "小锅置于中高火，融化60克黄油，不让黄油变褐；用打蛋器拌入35克面粉，搅成糊状，边搅边炒约1分钟，至生面粉气味消失。持续搅打，将700毫升牛奶以细流倒入，或每次加几汤匙、分次加入；锅的边角也要搅到，使酱汁均匀。混合物会先明显变稠，待牛奶全部加入后重新变稀。",
         "duration": 60,
         "heat": null,
         "timerRequired": false,
@@ -12695,7 +12262,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-04",
-        "instruction": "先选定一种面片路线：市售鲜面片、普通干面片或免煮面片均不需制作面团，跳过本步的自制操作。仅选自制鲜面片时，依原信源链接的鲜面团配方做到其第10步，使用双倍配方制成约900克面片；压面机可选第6或第7档，将长面片切成约20厘米长的矩形。多备一些面片可防叠层时不够，实际可能用不完。普通鲜面片或干面片执行步骤5、6后跳过步骤7，免煮面片跳过步骤5、6，仅执行步骤7。",
+        "instruction": "看面片包装。需要先煮的面片按第5、6步处理，然后跳过第7步。包装标明免煮的面片跳过第5、6步，只做第7步。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -12705,7 +12272,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-05",
-        "instruction": "仅鲜面片或普通干面片执行：准备一锅加盐的沸水，必要时分批将面片煮至有嚼劲；市售面片通常比包装建议时间少煮约1分钟。用漏勺或网筛捞出，立即放入一大盆冰水中。",
+        "instruction": "面片需要先煮时，准备一锅加盐的沸水，必要时分批将面片煮至有嚼劲；市售面片通常比包装建议时间少煮约1分钟。用漏勺或网筛捞出，立即放入一大盆冰水中。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -12778,7 +12345,7 @@ window.YANHUO_RECIPES = [
     ],
     "sourceLimitations": [
       "来源总用时80分钟从已备好温热博洛尼亚肉酱开始，不包含另做肉酱的225分钟。",
-      "鲜面片或普通干面片走煮制及冰水冷却路线，免煮面片仅走温水浸泡路线；同一批面片不能重复执行两条路线。"
+      "按面片包装选一种做法。需要先煮的面片煮好后过冰水，免煮面片按本菜谱用温水泡软。"
     ],
     "imageThumb": "assets/dishes/sources/west-012-serious-eats/hero.webp",
     "imageFull": "assets/dishes/sources/west-012-serious-eats/hero.webp",
@@ -12927,8 +12494,8 @@ window.YANHUO_RECIPES = [
     "ingredients": [
       {
         "id": "ingredient-01",
-        "name": "意大利烩饭米",
-        "label": "意大利烩饭米250克",
+        "name": "大米",
+        "label": "大米250克（选适合煮烩饭的短粒米）",
         "isCore": true
       },
       {
@@ -12951,8 +12518,8 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-05",
-        "name": "热高汤",
-        "label": "热高汤800毫升",
+        "name": "高汤",
+        "label": "高汤800毫升，提前加热",
         "isCore": false
       },
       {
@@ -13137,8 +12704,8 @@ window.YANHUO_RECIPES = [
     "ingredients": [
       {
         "id": "ingredient-01",
-        "name": "牛里脊中心段",
-        "label": "牛里脊中心段500克",
+        "name": "牛里脊",
+        "label": "牛里脊500克",
         "isCore": true
       },
       {
@@ -13267,8 +12834,8 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-05",
-        "name": "珍珠洋葱",
-        "label": "珍珠洋葱150克",
+        "name": "洋葱",
+        "label": "洋葱150克",
         "isCore": false
       },
       {
@@ -13309,7 +12876,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-02",
-        "instruction": "炒胡萝卜洋葱，撒面粉，倒红酒和鸡汤，放鸡腿与香草。",
+        "instruction": "炒胡萝卜和洋葱，撒面粉，倒红酒和鸡汤，放鸡腿与香草。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -13467,8 +13034,8 @@ window.YANHUO_RECIPES = [
     "ingredients": [
       {
         "id": "ingredient-01",
-        "name": "白肉鱼",
-        "label": "白肉鱼300克",
+        "name": "鳕鱼",
+        "label": "鳕鱼300克，去刺切块",
         "isCore": true
       },
       {
@@ -13497,8 +13064,8 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-06",
-        "name": "茴香头",
-        "label": "茴香头150克",
+        "name": "茴香",
+        "label": "茴香150克（用球茎）",
         "isCore": false
       },
       {
@@ -13523,7 +13090,7 @@ window.YANHUO_RECIPES = [
     "steps": [
       {
         "id": "step-01",
-        "instruction": "橄榄油炒洋葱、茴香和番茄，加入白酒、鱼汤和藏红花煮20分钟。",
+        "instruction": "橄榄油炒洋葱、切好的茴香球茎和番茄，加入白酒、鱼汤和藏红花煮20分钟。",
         "duration": 1200,
         "heat": null,
         "timerRequired": true,
@@ -13533,7 +13100,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-02",
-        "instruction": "先下鱼块，再下虾和贻贝。",
+        "instruction": "先下鳕鱼块，再下虾和贻贝。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -13587,12 +13154,6 @@ window.YANHUO_RECIPES = [
         "name": "土豆",
         "label": "土豆1.6千克，约4个大土豆，去皮切约2.5厘米块",
         "isCore": true
-      },
-      {
-        "id": "ingredient-02",
-        "name": "清水",
-        "label": "清水适量（漂洗和煮土豆用）",
-        "isCore": false
       },
       {
         "id": "ingredient-03",
@@ -13662,26 +13223,26 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-14",
-        "name": "干红葡萄酒",
-        "label": "干红葡萄酒240毫升",
+        "name": "红葡萄酒",
+        "label": "红葡萄酒240毫升（选不甜的）",
         "isCore": false
       },
       {
         "id": "ingredient-15",
-        "name": "百里香枝",
-        "label": "百里香枝2枝",
+        "name": "百里香",
+        "label": "百里香2枝",
         "isCore": false
       },
       {
         "id": "ingredient-16",
-        "name": "月桂叶",
-        "label": "月桂叶1片",
+        "name": "香叶",
+        "label": "香叶1片",
         "isCore": false
       },
       {
         "id": "ingredient-17",
-        "name": "伍斯特酱",
-        "label": "伍斯特酱15毫升",
+        "name": "酸辣调味汁",
+        "label": "酸辣调味汁15毫升",
         "isCore": false
       },
       {
@@ -13768,7 +13329,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-05",
-        "instruction": "转中火加入番茄膏，边搅拌边炒1分钟。倒入干红葡萄酒并以高火煮至微沸，刮起锅底褐色焦香物，继续煮至酒液几乎收干。加入预先混合的鸡汤和明胶、百里香、月桂叶、伍斯特酱及可选酵母酱；将面粉均匀撒在肉馅上并拌匀。煮至微沸后转小火，煮约20分钟至肉汁收浓；取出百里香枝和月桂叶，拌入豌豆，以盐和黑胡椒调味。",
+        "instruction": "转中火加入番茄膏，边搅拌边炒1分钟。倒入红葡萄酒并以高火煮至微沸，刮起锅底褐色焦香物，继续煮至酒液几乎收干。加入预先混合的鸡汤和明胶、百里香、香叶、酸辣调味汁及可选酵母酱；将面粉均匀撒在肉馅上并拌匀。煮至微沸后转小火，煮约20分钟至肉汁收浓；取出百里香枝和香叶，拌入豌豆，以盐和黑胡椒调味。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -13854,8 +13415,8 @@ window.YANHUO_RECIPES = [
     "ingredients": [
       {
         "id": "ingredient-01",
-        "name": "牛肩肉",
-        "label": "牛肩肉700克",
+        "name": "牛肉",
+        "label": "牛肉700克（选适合炖煮的部位）",
         "isCore": true
       },
       {
@@ -13884,8 +13445,8 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-06",
-        "name": "珍珠洋葱",
-        "label": "珍珠洋葱150克",
+        "name": "洋葱",
+        "label": "洋葱150克",
         "isCore": false
       },
       {
@@ -13930,7 +13491,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-03",
-        "instruction": "盖锅小火炖2小时，最后加入煎蘑菇和珍珠洋葱。",
+        "instruction": "盖锅小火炖2小时，最后加入煎过的蘑菇和洋葱。",
         "duration": 7200,
         "heat": "low",
         "timerRequired": true,
@@ -14293,8 +13854,8 @@ window.YANHUO_RECIPES = [
     "ingredients": [
       {
         "id": "ingredient-01",
-        "name": "牛猪混合肉馅",
-        "label": "牛猪混合肉馅400克",
+        "name": "肉馅",
+        "label": "肉馅400克（牛肉和猪肉混合）",
         "isCore": true
       },
       {
@@ -14411,8 +13972,8 @@ window.YANHUO_RECIPES = [
     "ingredients": [
       {
         "id": "ingredient-01",
-        "name": "牛肩肉",
-        "label": "牛肩肉600克",
+        "name": "牛肉",
+        "label": "牛肉600克（选适合炖煮的部位）",
         "isCore": true
       },
       {
@@ -14453,8 +14014,8 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-08",
-        "name": "葛缕子",
-        "label": "葛缕子1茶匙",
+        "name": "香料",
+        "label": "香料1茶匙（原配方用带茴香香味的葛缕子）",
         "isCore": false
       }
     ],
@@ -14471,7 +14032,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-02",
-        "instruction": "加入牛肉、番茄、高汤和葛缕子，小火炖60分钟。",
+        "instruction": "加入牛肉、番茄、高汤和香料，小火炖60分钟。",
         "duration": 3600,
         "heat": "low",
         "timerRequired": true,
@@ -14519,14 +14080,14 @@ window.YANHUO_RECIPES = [
     "ingredients": [
       {
         "id": "ingredient-01",
-        "name": "白肉鱼",
-        "label": "白肉鱼350克",
+        "name": "鳕鱼",
+        "label": "鳕鱼350克，去刺切条",
         "isCore": true
       },
       {
         "id": "ingredient-02",
-        "name": "小玉米饼",
-        "label": "小玉米饼8张",
+        "name": "玉米饼",
+        "label": "玉米饼8张",
         "isCore": true
       },
       {
@@ -14549,8 +14110,8 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-06",
-        "name": "番茄莎莎",
-        "label": "番茄莎莎120克",
+        "name": "番茄蘸酱",
+        "label": "番茄蘸酱120克",
         "isCore": false
       },
       {
@@ -14569,7 +14130,7 @@ window.YANHUO_RECIPES = [
     "steps": [
       {
         "id": "step-01",
-        "instruction": "面粉和冰啤酒调糊，鱼条蘸糊炸至金黄熟透。",
+        "instruction": "面粉和冰啤酒调糊，鳕鱼条蘸面糊炸至金黄熟透。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -14589,7 +14150,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-03",
-        "instruction": "饼中放卷心菜、炸鱼、莎莎和青柠酱。",
+        "instruction": "饼中放卷心菜、炸鱼、番茄蘸酱和青柠酱。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -14631,8 +14192,8 @@ window.YANHUO_RECIPES = [
     "ingredients": [
       {
         "id": "ingredient-01",
-        "name": "面粉薄饼",
-        "label": "面粉薄饼4张",
+        "name": "薄饼",
+        "label": "薄饼4张",
         "isCore": true
       },
       {
@@ -14667,8 +14228,8 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-07",
-        "name": "莎莎酱",
-        "label": "莎莎酱适量",
+        "name": "番茄蘸酱",
+        "label": "番茄蘸酱适量",
         "isCore": false
       }
     ],
@@ -14695,7 +14256,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-03",
-        "instruction": "两面煎至金黄且芝士融化，切角配莎莎。",
+        "instruction": "两面煎至金黄且芝士融化，切角配番茄蘸酱。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -14748,8 +14309,8 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-03",
-        "name": "加拿大培根",
-        "label": "加拿大培根4片",
+        "name": "培根",
+        "label": "培根4片",
         "isCore": true
       },
       {
@@ -14786,7 +14347,7 @@ window.YANHUO_RECIPES = [
     "steps": [
       {
         "id": "step-01",
-        "instruction": "蛋黄隔温水打发，缓慢加入融化黄油和柠檬汁制荷兰酱。",
+        "instruction": "蛋黄隔温水打发，缓慢加入融化黄油和柠檬汁制蛋黄黄油酱。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -14806,7 +14367,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-03",
-        "instruction": "烤热松饼，依次放培根、水波蛋和荷兰酱。",
+        "instruction": "烤热松饼，依次放培根、水波蛋和蛋黄黄油酱。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -14854,8 +14415,8 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-02",
-        "name": "酪乳",
-        "label": "酪乳250毫升",
+        "name": "发酵乳",
+        "label": "发酵乳250毫升（买酪乳）",
         "isCore": true
       },
       {
@@ -14866,8 +14427,8 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-04",
-        "name": "融化黄油",
-        "label": "融化黄油30克",
+        "name": "黄油",
+        "label": "黄油30克，提前融化",
         "isCore": false
       },
       {
@@ -14904,7 +14465,7 @@ window.YANHUO_RECIPES = [
     "steps": [
       {
         "id": "step-01",
-        "instruction": "干料混匀，另将酪乳、鸡蛋和黄油混匀。",
+        "instruction": "干料混匀，另将发酵乳、鸡蛋和黄油混匀。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -14938,7 +14499,7 @@ window.YANHUO_RECIPES = [
     "source": "https://www.bbcgoodfood.com/recipes/category/cuisine-collections?page=2",
     "time": 35,
     "timeBasis": "estimated",
-    "difficulty": "适中",
+    "difficulty": "进阶",
     "defaultServings": 2,
     "servingsBasis": "estimated",
     "allergens": [
@@ -14997,13 +14558,13 @@ window.YANHUO_RECIPES = [
       {
         "id": "ingredient-06",
         "name": "洋葱",
-        "label": "洋葱2中个，约480克，切细末",
+        "label": "洋葱2个（中等大小，约480克），切碎",
         "isCore": false
       },
       {
         "id": "ingredient-07",
         "name": "肉末",
-        "label": "肉末1800克（可全用牛肉末，或用牛肉末2磅、猪肉末1磅和小牛肉末1磅混合，分两次下锅）",
+        "label": "肉末1800克（可全用牛肉末，也可用牛肉末1350克和猪肉末450克混合，分两次下锅）",
         "isCore": false
       },
       {
@@ -15014,14 +14575,14 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-09",
-        "name": "干白葡萄酒或干红葡萄酒",
-        "label": "干白葡萄酒或干红葡萄酒350毫升",
+        "name": "葡萄酒",
+        "label": "葡萄酒350毫升（白葡萄酒或红葡萄酒都行，选不甜的）",
         "isCore": false
       },
       {
         "id": "ingredient-10",
-        "name": "月桂叶",
-        "label": "月桂叶2片",
+        "name": "香叶",
+        "label": "香叶2片",
         "isCore": false
       },
       {
@@ -15038,8 +14599,8 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "ingredient-13",
-        "name": "亚洲鱼露",
-        "label": "亚洲鱼露3毫升",
+        "name": "鱼露",
+        "label": "鱼露3毫升",
         "isCore": false
       },
       {
@@ -15082,7 +14643,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-04",
-        "instruction": "拌入60毫升番茄膏，边翻动边炒2分钟；倒入350毫升干白或干红葡萄酒，刮起锅底附着物，煮至沸腾。再煮约5分钟，至生酒精气味消失，加入2片月桂叶。",
+        "instruction": "拌入60毫升番茄膏，边翻动边炒2分钟；倒入350毫升葡萄酒，刮起锅底附着物，煮至沸腾。再煮约5分钟，至生酒精气味消失，加入2片香叶。",
         "duration": null,
         "heat": null,
         "timerRequired": false,
@@ -15092,7 +14653,7 @@ window.YANHUO_RECIPES = [
       },
       {
         "id": "step-05",
-        "instruction": "倒入步骤1的高汤，将容器中全部吸水吉利丁也刮入锅中。煮至微沸后调低火力，保持非常轻柔的微沸；加入适量盐、一撮肉豆蔻粉和3毫升鱼露。间或翻动，微沸约3小时，至肉酱浓稠且基本没有多余液体；撇去并丢弃表面浮油，取出月桂叶。拌入120毫升淡奶油，再按口味调整盐量。",
+        "instruction": "倒入步骤1的高汤，将容器中全部吸水吉利丁也刮入锅中。煮至微沸后调低火力，保持非常轻柔的微沸；加入适量盐、一撮肉豆蔻粉和3毫升鱼露。间或翻动，微沸约3小时，至肉酱浓稠且基本没有多余液体；撇去并丢弃表面浮油，取出香叶。拌入120毫升淡奶油，再按口味调整盐量。",
         "duration": 10800,
         "heat": null,
         "timerRequired": true,

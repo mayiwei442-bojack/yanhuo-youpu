@@ -218,7 +218,8 @@ try {
   await page.goto(`${baseUrl}#/recipe/cn-016`, { waitUntil: "load" });
   await page.waitForSelector(".detail-page");
   const importedRecipeText = await page.locator(".detail-page").innerText();
-  assert(importedRecipeText.includes("回锅肉") && importedRecipeText.includes("男性每人0.5斤") && importedRecipeText.includes("豆瓣酱10毫升"), "回锅肉详情缺少上游配方数据");
+  const porkIngredient = page.locator(".ingredient-row").filter({ hasText: "五花肉" });
+  assert(importedRecipeText.includes("回锅肉") && importedRecipeText.includes("豆瓣酱10毫升") && (await porkIngredient.innerText()).includes("150—250克"), "回锅肉详情缺少食材或用量");
   const importedRecipeImage = page.locator('.detail-hero img[alt="回锅肉"]');
   await importedRecipeImage.waitFor();
   assert((await importedRecipeImage.getAttribute("src") || "").includes("26-huiguo-rou.jpeg"), "回锅肉详情没有使用迁入图片");
@@ -319,8 +320,8 @@ try {
         assert(shared.includes("来源未注明总用时") && !/\d+\s*分钟/u.test(shared), `${recipe.id} 分享包含无依据总时长`);
       }
       if (recipe.id === "cn-010") {
-        assert(recipe.ingredients[11].name === "清水" && recipe.ingredients[11].label === "清水半碗", "地三鲜的半碗水量混入食材身份");
-        assert((await mediaPage.locator(".ingredient-copy strong").nth(11).innerText()).trim() === "清水", "地三鲜食材名称未正确显示");
+        assert(!recipe.ingredients.some((item) => item.name === "清水"), "地三鲜的水仍被列为食材");
+        assert(recipe.steps.some((step) => step.instruction.includes("半碗") && step.instruction.includes("水")), "地三鲜做法缺少水量");
         await mediaPage.goto(`${baseUrl}#/recipes`, { waitUntil: "load" });
         assert(await mediaPage.locator('[data-action="open-recipe"][data-id="cn-010"] .card-meta').count() === 1, "地三鲜菜谱卡片不存在");
         assert(!(await mediaPage.locator('[data-action="open-recipe"][data-id="cn-010"] .card-meta').innerText()).includes("MIN"), "地三鲜卡片仍显示默认总时长");
@@ -374,7 +375,7 @@ try {
       }
       if (recipe.id === "cn-004") {
         assert(recipe.time === 45 && !recipe.allergens.includes("fish") && recipe.flags.containsAlcohol, "鱼香名称误作鱼过敏原或绍兴酒遗漏");
-        assert(recipe.ingredients.length === 22, "鱼香肉丝分组食材被错误拆分或合并");
+        assert(recipe.ingredients.length === 19, "鱼香肉丝食材数量不正确");
       }
       if (recipe.id === "west-004") {
         assert(recipe.time === 35 && recipe.defaultServings === 4, "凯撒沙拉的来源总时长或4人份被默认值覆盖");
